@@ -1,0 +1,286 @@
+.section {
+  position: relative;
+  padding: 78px 0 0;
+  background: #f7f7f9;
+}
+
+.inner {
+  max-width: var(--en-shell);
+  margin-inline: auto;
+  padding: 0 96px;
+}
+
+.head {
+  text-align: center;
+}
+
+.title {
+  color: #0a1b3f;
+  font-family: var(--en-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.014em;
+}
+
+.sub {
+  margin-top: 8px;
+  color: #747b88;
+  font-family: var(--en-body);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0.004em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 29px;
+  margin: 42px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  height: 156px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow:
+    0 18px 36px -28px rgba(20, 36, 66, 0.34),
+    0 2px 8px -6px rgba(20, 36, 66, 0.14);
+  transition:
+    transform 0.5s var(--en-ease),
+    box-shadow 0.5s var(--en-ease);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 19px;
+  border: 2px solid transparent;
+  pointer-events: none;
+  transition:
+    border-color 0.35s var(--en-ease),
+    box-shadow 0.35s var(--en-ease);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 28px 48px -28px rgba(20, 36, 66, 0.4),
+    0 4px 12px -6px rgba(20, 36, 66, 0.16);
+}
+
+.active {
+  transform: translateY(-3px);
+  box-shadow:
+    0 26px 48px -26px rgba(120, 88, 40, 0.5),
+    0 4px 12px -6px rgba(20, 36, 66, 0.16);
+}
+
+.active::before {
+  border-color: rgba(200, 161, 95, 0.98);
+  box-shadow: 0 0 0 5px rgba(200, 161, 95, 0.15);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  height: 100%;
+  padding: 0 22px 0 25px;
+}
+
+.tile {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 95px;
+  height: 95px;
+  border-radius: 16px;
+  background: var(--tile, #eef0f3);
+}
+
+.icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  max-width: 204px;
+}
+
+.name {
+  color: #0b1c3c;
+  font-family: var(--en-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.24;
+  letter-spacing: -0.006em;
+}
+
+.desc {
+  color: #6c7380;
+  font-family: var(--en-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.42;
+  letter-spacing: 0.002em;
+}
+
+.badge {
+  position: absolute;
+  top: 11px;
+  right: 13px;
+  z-index: 1;
+  padding: 3px 9px 2px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f7e3c1 0%, #e2bc86 100%);
+  color: #6a4a20;
+  font-family: var(--en-display);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    opacity 0.35s var(--en-ease),
+    transform 0.35s var(--en-ease);
+  pointer-events: none;
+}
+
+.active .badge {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 1280px) {
+  .inner {
+    padding: 0 56px;
+  }
+  .grid {
+    gap: 26px 22px;
+  }
+  .card {
+    height: 146px;
+  }
+  .link {
+    gap: 18px;
+    padding: 0 18px;
+  }
+  .tile {
+    width: 84px;
+    height: 84px;
+    border-radius: 14px;
+  }
+  .icon {
+    width: 42px;
+    height: 42px;
+  }
+  .name {
+    font-size: 20px;
+  }
+  .desc {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .section {
+    padding-top: 60px;
+  }
+  .inner {
+    padding: 0 44px;
+  }
+  .title {
+    font-size: 32px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 32px;
+  }
+  .card {
+    height: 140px;
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    /* clears the assistant card that hangs below the hero */
+    padding-top: 116px;
+  }
+  .inner {
+    padding: 0 18px;
+  }
+  .head .sub {
+    display: none;
+  }
+  .title {
+    font-size: 22px;
+    line-height: 1.2;
+    letter-spacing: -0.008em;
+  }
+  .grid {
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .card {
+    height: auto;
+    min-height: 62px;
+    border-radius: 12px;
+    box-shadow:
+      0 10px 22px -16px rgba(20, 36, 66, 0.34),
+      0 1px 4px -2px rgba(20, 36, 66, 0.1);
+  }
+  .card::before {
+    inset: -2px;
+    border-radius: 14px;
+    border-width: 1.5px;
+  }
+  .link {
+    gap: 8px;
+    padding: 10px 8px;
+  }
+  .tile {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+  }
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+  .body {
+    gap: 2px;
+    max-width: none;
+  }
+  .name {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.002em;
+  }
+  .desc {
+    font-size: 9.6px;
+    line-height: 1.32;
+    letter-spacing: 0;
+  }
+  .badge {
+    top: 4px;
+    right: 5px;
+    padding: 2px 5px 1px;
+    font-size: 7px;
+    letter-spacing: 0.05em;
+  }
+}

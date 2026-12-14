@@ -1,0 +1,414 @@
+.hero {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  height: 833px;
+  background-color: #071630;
+  background-image: url("/images/en/hero-bg.webp");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 12, 28, 0.4) 0%,
+      rgba(3, 12, 28, 0.18) 38%,
+      rgba(3, 12, 28, 0) 62%
+    ),
+    linear-gradient(180deg, rgba(3, 12, 28, 0.14) 0%, rgba(3, 12, 28, 0) 30%);
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 44px;
+  max-width: var(--en-shell);
+  height: 100%;
+  margin-inline: auto;
+  padding: 0 116px 0 96px;
+}
+
+.copy {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 700px;
+  padding-top: 115px;
+  animation: copy-in 0.9s var(--en-ease-soft) both;
+}
+
+@keyframes copy-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.eyebrow {
+  color: #e5cba3;
+  font-family: var(--en-body);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.title {
+  margin-top: 23px;
+  color: #ffffff;
+  font-family: var(--en-display);
+  font-size: 58px;
+  font-weight: 700;
+  line-height: 64px;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 24px rgba(2, 10, 26, 0.4);
+}
+
+.titleDesktop {
+  display: block;
+}
+
+.titleMobile {
+  display: none;
+}
+
+.titleLine {
+  display: block;
+  white-space: nowrap;
+}
+
+.titleLineLast {
+  padding-bottom: 4px;
+}
+
+.subtitle {
+  margin-top: 20px;
+  max-width: 660px;
+  color: #e6dccb;
+  font-family: var(--en-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: 0.004em;
+  text-shadow: 0 1px 12px rgba(2, 10, 26, 0.35);
+}
+
+.subtitleDesktop {
+  display: block;
+}
+
+.subtitleMobile {
+  display: none;
+}
+
+.subtitleLine {
+  display: block;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 31px;
+  margin-top: 48px;
+}
+
+.cta {
+  height: 55px;
+  padding: 0 30px;
+  gap: 9px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.006em;
+}
+
+.cta svg {
+  width: 19px;
+  height: 19px;
+}
+
+.browse {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+  color: #ffffff;
+  font-family: var(--en-body);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.004em;
+  white-space: nowrap;
+  transition: color 0.3s var(--en-ease);
+}
+
+.browse svg {
+  transition: transform 0.3s var(--en-ease);
+}
+
+.browse:hover {
+  color: #f4d7a8;
+}
+
+.browse:hover svg {
+  transform: translateX(3px);
+}
+
+.cardSlot {
+  flex: 0 0 auto;
+  margin-top: 124px;
+}
+
+/* ---------- compact desktop (1001 – 1280) ---------- */
+
+@media (max-width: 1280px) {
+  .stage {
+    padding: 0 56px;
+    gap: 32px;
+  }
+  .copy {
+    padding-top: 96px;
+  }
+  .title {
+    font-size: 52px;
+    line-height: 56px;
+    margin-top: 20px;
+  }
+  .eyebrow {
+    font-size: 12px;
+  }
+  .subtitle {
+    margin-top: 16px;
+    font-size: 16.5px;
+    line-height: 27px;
+  }
+  .subtitleLine {
+    white-space: normal;
+  }
+  .actions {
+    margin-top: 38px;
+    gap: 24px;
+  }
+  .cta {
+    height: 50px;
+    padding: 0 26px;
+    font-size: 15.5px;
+  }
+  .browse {
+    font-size: 15.5px;
+  }
+  .cardSlot {
+    margin-top: 96px;
+  }
+}
+
+/* ---------- tablet: stacked hero (721 – 1000) ---------- */
+
+@media (max-width: 1000px) {
+  .hero {
+    height: auto;
+    min-height: 560px;
+    padding: 52px 0 60px;
+    overflow: hidden;
+  }
+  .hero::before {
+    background:
+      linear-gradient(180deg, rgba(3, 12, 28, 0.52) 0%, rgba(3, 12, 28, 0.36) 45%, rgba(3, 12, 28, 0.64) 100%);
+  }
+  .stage {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+    height: auto;
+    padding: 0 44px;
+  }
+  .copy {
+    padding-top: 0;
+    max-width: 640px;
+  }
+  .title {
+    font-size: 48px;
+    line-height: 52px;
+  }
+  .subtitle {
+    font-size: 16px;
+    line-height: 26px;
+    max-width: 560px;
+  }
+  .subtitleLine {
+    white-space: normal;
+  }
+  .actions {
+    margin-top: 28px;
+  }
+  .cardSlot {
+    margin-top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* ---------- mobile (05 structure, readable type) ---------- */
+
+@media (max-width: 720px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    padding: 26px 0 0;
+    overflow: visible;
+    background-image: url("/images/en/m-hero-bg.webp"), url("/images/en/hero-bg.webp");
+    background-position: center top;
+    background-size: cover;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(3, 12, 28, 0.42) 0%,
+        rgba(3, 12, 28, 0.12) 46%,
+        rgba(3, 12, 28, 0.34) 100%
+      ),
+      linear-gradient(90deg, rgba(3, 12, 28, 0.34) 0%, rgba(3, 12, 28, 0) 72%);
+  }
+
+  .stage {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    padding: 0;
+  }
+
+  .copy {
+    flex: 0 0 auto;
+    padding: 0 20px;
+    max-width: none;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.17em;
+    font-weight: 600;
+  }
+
+  .title {
+    margin-top: 10px;
+    font-size: 27px;
+    line-height: 31px;
+    letter-spacing: -0.012em;
+    text-shadow: 0 2px 12px rgba(2, 10, 26, 0.38);
+  }
+
+  .titleDesktop {
+    display: none;
+  }
+
+  .titleMobile {
+    display: block;
+  }
+
+  .titleMobile .titleLine {
+    white-space: nowrap;
+  }
+
+  .subtitle {
+    margin-top: 12px;
+    max-width: none;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0.004em;
+  }
+
+  .subtitleDesktop {
+    display: none;
+  }
+
+  .subtitleMobile {
+    display: block;
+  }
+
+  .subtitleMobile .subtitleLine {
+    white-space: normal;
+  }
+
+  .actions {
+    margin-top: 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .cta {
+    height: 44px;
+    padding: 0 22px;
+    gap: 8px;
+    font-size: 14px;
+    letter-spacing: 0.006em;
+  }
+
+  .cta svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .browse {
+    gap: 6px;
+    padding-bottom: 3px;
+    font-size: 13.5px;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+  }
+
+  .browse svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .cardSlot {
+    display: block;
+    flex: 0 0 auto;
+    width: auto;
+    margin: 22px 18px -86px;
+    padding: 0;
+  }
+}
+
+/* very small phones (320–350): H1 must still fit on two lines */
+@media (max-width: 350px) {
+  .title {
+    font-size: 24px;
+    line-height: 28px;
+  }
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.13em;
+  }
+  .subtitle {
+    font-size: 12.5px;
+    line-height: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy {
+    animation: none;
+  }
+}

@@ -1,0 +1,213 @@
+.section {
+  position: relative;
+  padding: 37.5px 0 38px;
+}
+
+.title {
+  color: #0a0a0c;
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+.sub {
+  margin-top: 14px;
+  color: #6e7480;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.012em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 391px));
+  justify-content: center;
+  gap: 27px;
+  margin-top: 28.5px;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 271px;
+  padding: 18px 22px 21px;
+  border-radius: 18px;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #fefefe 0%, #fbfafb 62%, #f7f5f6 100%);
+  box-shadow:
+    0 26px 46px -34px rgba(20, 36, 66, 0.3),
+    0 2px 10px -8px rgba(20, 36, 66, 0.15);
+  overflow: hidden;
+  transition:
+    transform 0.55s var(--ease-out),
+    box-shadow 0.55s var(--ease-out);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(70% 60% at 50% 0%, rgba(255, 246, 232, 0.7) 0%, rgba(255, 246, 232, 0) 70%);
+  opacity: 0;
+  transition: opacity 0.55s var(--ease-out);
+  pointer-events: none;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 38px 60px -34px rgba(20, 36, 66, 0.38),
+    0 4px 14px -8px rgba(20, 36, 66, 0.2);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.iconRing {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: radial-gradient(120% 120% at 30% 20%, #ffffff 0%, #fdfaf6 70%, #f7f1e8 100%);
+  box-shadow:
+    0 12px 24px -18px rgba(150, 110, 60, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    transform 0.5s var(--ease-out),
+    box-shadow 0.5s var(--ease-out);
+}
+
+.iconRing img {
+  display: block;
+}
+
+.card:hover .iconRing {
+  transform: translateY(-2px);
+}
+
+.name {
+  margin-top: 12px;
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+}
+
+.desc {
+  margin-top: 6px;
+  color: #6f7581;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.018em;
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-top: 22px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #f0d3a4 0%, #dcb176 42%, #c59253 100%);
+  color: #ffffff;
+  box-shadow:
+    0 1px 0 rgba(255, 249, 238, 0.8) inset,
+    0 -1px 0 rgba(120, 82, 38, 0.25) inset,
+    0 12px 22px -12px rgba(160, 112, 55, 0.72);
+  transition:
+    transform 0.45s var(--ease-out),
+    box-shadow 0.45s var(--ease-out),
+    filter 0.45s var(--ease-out);
+}
+
+.arrowIcon {
+  width: 22px;
+  height: 22px;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.card:hover .arrow {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 1px 0 rgba(255, 249, 238, 0.85) inset,
+    0 -1px 0 rgba(120, 82, 38, 0.25) inset,
+    0 16px 28px -12px rgba(160, 112, 55, 0.85);
+}
+
+.card:hover .arrowIcon {
+  transform: translateX(3px);
+}
+
+@media (max-width: 1320px) {
+  .name {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding-top: 64px;
+  }
+  .title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding-top: 48px;
+  }
+  .title {
+    font-size: 24px;
+  }
+  .sub {
+    margin-top: 8px;
+    font-size: 13px;
+    padding-inline: 20px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 24px;
+  }
+  .card {
+    height: auto;
+    padding: 22px 20px;
+  }
+  .iconRing {
+    width: 64px;
+    height: 64px;
+  }
+  .iconRing img {
+    width: 60px !important;
+    height: 58px !important;
+  }
+  .name {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  .desc {
+    margin-top: 2px;
+    font-size: 13px;
+    line-height: 21px;
+  }
+  .arrow {
+    width: 44px;
+    height: 44px;
+    margin-top: 14px;
+  }
+}

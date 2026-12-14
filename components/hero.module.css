@@ -1,0 +1,268 @@
+.hero {
+  position: relative;
+  background: #071630;
+  overflow: hidden;
+  isolation: isolate;
+  /* 1:1 design scale factor: 1 below 1413px, viewport/1413 above */
+  --hs: max(1, tan(atan2(100vw, 1413px)));
+  height: calc(623px * var(--hs));
+}
+
+.stage {
+  position: relative;
+  width: 1413px;
+  height: 623px;
+  margin-inline: auto;
+  transform: scale(var(--hs));
+  transform-origin: top center;
+}
+
+.art {
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/cn/hero-art.png");
+  background-image: image-set(
+    url("/images/cn/hero-art.png") 1x,
+    url("/images/cn/hero-art@2x.jpg") 2x
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  z-index: -2;
+}
+
+.glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(46% 58% at 22% 44%, rgba(28, 62, 116, 0.22) 0%, rgba(7, 22, 48, 0) 70%),
+    linear-gradient(90deg, rgba(4, 12, 28, 0.5) 0%, rgba(4, 12, 28, 0.18) 26%, rgba(4, 12, 28, 0) 46%);
+  animation: hero-breathe 9s ease-in-out infinite;
+}
+
+@keyframes hero-breathe {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.copy {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 760px;
+  padding: 125px 0 0 72px;
+  animation: copy-in 1.1s var(--ease-soft) both;
+}
+
+@keyframes copy-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.eyebrow {
+  color: #e5cba3;
+  font-family: var(--font-latin);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.eyebrow::after {
+  content: "";
+  display: block;
+  width: 46px;
+  height: 2px;
+  margin-top: 13px;
+  background: linear-gradient(90deg, #edd3a5 0%, #c08c49 100%);
+  border-radius: 2px;
+  box-shadow: 0 0 12px rgba(233, 195, 135, 0.35);
+}
+
+.title {
+  margin-top: 14px;
+  color: #ffffff;
+  font-size: 66px;
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  text-shadow:
+    0 2px 26px rgba(2, 10, 26, 0.45),
+    0 0 44px rgba(70, 120, 200, 0.18);
+}
+
+.subtitle {
+  margin-top: 22px;
+  color: #e9d2ab;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 33px;
+  letter-spacing: 0.012em;
+  text-shadow: 0 1px 14px rgba(2, 10, 26, 0.4);
+}
+
+.subtitleLine {
+  display: block;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 39px;
+  margin-top: 48px;
+}
+
+.actions :global(.link-underline) {
+  position: relative;
+  top: 3px;
+}
+
+.cta {
+  height: 54px;
+  padding: 0 26px 0 30px;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.cta :global(.btn__arrow) path {
+  stroke-width: 1.5;
+}
+
+@media (min-width: 1413px) {
+  /* draw the hero art as a real background (outside the scaled stage) so the
+     browser rasterises it at device resolution instead of scaling a bitmap */
+  .hero {
+    background-image: url("/images/cn/hero-art@4x.webp");
+    background-size: 100% 100%;
+    background-position: top center;
+    background-repeat: no-repeat;
+  }
+
+  .art {
+    display: none;
+  }
+}
+
+@media (max-width: 1412px) {
+  .hero {
+    height: 623px;
+  }
+  .stage {
+    width: 100%;
+    transform: none;
+  }
+  .art {
+    background-image: url("/images/cn/hero.jpg");
+  background-image: image-set(
+    url("/images/cn/hero.jpg") 1x,
+    url("/images/cn/hero@2x.jpg") 2x
+  );
+    background-size: cover;
+    background-position: 68% top;
+  }
+  .copy {
+    width: 760px;
+    max-width: 100%;
+    padding: 118px 40px 0;
+  }
+  .title {
+    font-size: 58px;
+  }
+  .subtitle {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .hero {
+    height: auto;
+    padding-bottom: 40px;
+  }
+  .stage {
+    height: auto;
+  }
+  .art {
+    background-image: url("/images/cn/hero.jpg");
+  background-image: image-set(
+    url("/images/cn/hero.jpg") 1x,
+    url("/images/cn/hero@2x.jpg") 2x
+  );
+    background-position: 68% top;
+  }
+  .copy {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    padding: 100px 40px 0;
+  }
+  .title {
+    font-size: clamp(38px, 6.4vw, 56px);
+    white-space: normal;
+  }
+  .subtitle {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    height: auto;
+    min-height: 540px;
+  }
+  .art {
+    background-size: cover;
+    background-position: 72% top;
+  }
+  .glow {
+    background:
+      linear-gradient(180deg, rgba(4, 12, 28, 0.72) 0%, rgba(4, 12, 28, 0.32) 46%, rgba(4, 12, 28, 0.72) 100%);
+  }
+  .copy {
+    padding: 84px 24px 0;
+  }
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    white-space: normal;
+  }
+  .eyebrow::after {
+    margin-top: 11px;
+    width: 36px;
+  }
+  .title {
+    margin-top: 12px;
+    font-size: 35px;
+    line-height: 1.16;
+  }
+  .subtitle {
+    margin-top: 14px;
+    font-size: 15px;
+    line-height: 26px;
+  }
+  .actions {
+    gap: 24px;
+    margin-top: 28px;
+  }
+  .cta {
+    height: 48px;
+    padding: 0 20px 0 24px;
+    font-size: 16px;
+  }
+}

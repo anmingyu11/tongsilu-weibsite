@@ -1,0 +1,72 @@
+// 通丝路双站 · 申请/询盘后端数据模型
+// 契约：docs/api-contract.md（唯一权威）
+// 说明：site / intent / status / businessType / locale 的可选值由应用层 class-validator 校验；
+// 这里使用文本列，值与契约中的小写枚举严格一致（避免 PG enum 与 API 表示之间的映射）。
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// 品类主数据（来源：通丝路双站品类与内容规划表.xlsx / prisma/categories.json）
+/// 10 条：国内站 4 + 海外站 6
+model Category {
+  id             String   @id @default(cuid())
+  site           String   @db.VarChar(8)
+  slug           String   @db.VarChar(80)
+  nameZh         String   @map("name_zh")
+  nameEn         String   @map("name_en")
+  audience       String   @db.Text
+  businessModel  String   @map("business_model") @db.Text
+  highlights     String   @db.Text
+  geoContent     String   @map("geo_content") @db.Text
+  compliance     String   @db.Text
+  aiCapabilities String   @map("ai_capabilities") @db.Text
+  priority       String   @db.VarChar(16)
+  sortOrder      Int      @default(0) @map("sort_order")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  @@unique([site, slug])
+  @@index([site, sortOrder])
+  @@map("categories")
+}
+
+/// 合作伙伴申请 / 询盘（/partner、/en/partner 提交）
+model Application {
+  id           String   @id @default(uuid())
+  reference    String   @unique @db.VarChar(32)
+  site         String   @db.VarChar(8)
+  intent       String   @default("partner") @db.VarChar(16)
+  company      String   @db.VarChar(120)
+  contactName  String   @map("contact_name") @db.VarChar(80)
+  email        String   @db.VarChar(160)
+  phone        String   @db.VarChar(40)
+  location     String   @db.VarChar(120)
+  businessType String   @map("business_type") @db.VarChar(32)
+  /// 品类 slug 数组（1–8 个，属于该站点；入库前已 trim/去重）
+  categories   String[]
+  volume       String   @default("") @db.VarChar(120)
+  message      String   @db.Text
+  consent      Boolean  @default(true)
+  status       String   @default("new") @db.VarChar(16)
+  adminNote    String   @default("") @map("admin_note") @db.Text
+  locale       String   @db.VarChar(8)
+  sourcePath   String   @default("") @map("source_path") @db.VarChar(200)
+  /// 以下两项仅供管理员风控排查，不在公开接口/列表接口返回
+  ip           String   @default("") @db.VarChar(64)
+  userAgent    String   @default("") @map("user_agent") @db.VarChar(512)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@index([createdAt])
+  @@index([site, createdAt])
+  @@index([intent])
+  @@index([status])
+  @@index([email])
+  @@map("applications")
+}

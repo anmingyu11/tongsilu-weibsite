@@ -1,0 +1,443 @@
+/* ============================================================
+   产品线页面（/products、/en/products 及详情页）
+   沿用两端已有设计 token，不引入新依赖
+   ============================================================ */
+
+.root {
+  min-height: 100vh;
+  background: var(--nav-bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.rootEn {
+  font-family: var(--en-body);
+}
+
+.shell {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ---------- hero ---------- */
+
+.hero {
+  position: relative;
+  padding: 132px 0 64px;
+  color: #f4f1ea;
+  background:
+    radial-gradient(120% 90% at 82% 0%, rgba(88, 116, 158, 0.34) 0%, rgba(10, 24, 48, 0) 62%),
+    linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 100%);
+}
+
+.rootEn .hero {
+  padding-top: 150px;
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 26px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: rgba(233, 220, 196, 0.66);
+}
+
+.crumbs li + li::before {
+  content: "/";
+  margin-right: 8px;
+  color: rgba(233, 220, 196, 0.38);
+}
+
+.crumbs a {
+  color: rgba(233, 220, 196, 0.82);
+}
+
+.crumbs a:hover {
+  color: #ffe3b3;
+}
+
+.crumbs [aria-current="page"] {
+  color: #ffe3b3;
+}
+
+.eyebrow {
+  margin-bottom: 18px;
+  color: var(--gold-300);
+  font-family: var(--font-latin);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.rootEn .eyebrow {
+  font-family: var(--en-display);
+}
+
+.h1 {
+  max-width: 24ch;
+  font-size: clamp(32px, 4.2vw, 54px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: 0.01em;
+}
+
+.rootEn .h1 {
+  font-family: var(--en-display);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.lead {
+  margin-top: 18px;
+  color: var(--gold-200);
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-weight: 500;
+}
+
+.intro {
+  max-width: 68ch;
+  margin-top: 22px;
+  color: rgba(240, 236, 228, 0.78);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.notice {
+  max-width: 68ch;
+  margin-top: 26px;
+  padding: 14px 18px;
+  border: 1px solid rgba(224, 184, 120, 0.34);
+  border-radius: 10px;
+  background: rgba(7, 18, 38, 0.42);
+  color: rgba(244, 233, 214, 0.82);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+/* ---------- buttons ---------- */
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border: 1px solid rgba(255, 240, 210, 0.92);
+  border-radius: 999px;
+  color: #17233c;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, #fff1d2 0%, #f3d3a2 45%, #d5a264 100%);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 14px 34px -14px rgba(203, 150, 85, 0.62);
+  transition: transform 0.35s var(--ease-out), filter 0.35s var(--ease-out);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+
+.ghostBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 1px solid rgba(214, 187, 150, 0.6);
+  border-radius: 999px;
+  color: #ffe3b3;
+  font-size: 15px;
+  font-weight: 600;
+  transition: border-color 0.35s var(--ease-out), color 0.35s var(--ease-out);
+}
+
+.ghostBtn:hover {
+  border-color: rgba(255, 240, 210, 0.95);
+  color: #fff3dd;
+}
+
+/* ---------- content sections ---------- */
+
+.section {
+  padding: 72px 0;
+}
+
+.sectionAlt {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.h2 {
+  margin-bottom: 22px;
+  color: var(--ink);
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.rootEn .h2 {
+  font-family: var(--en-display);
+}
+
+.sectionNote {
+  margin-top: -12px;
+  margin-bottom: 30px;
+  color: var(--text-2);
+  font-size: 14px;
+}
+
+.paragraph {
+  max-width: 76ch;
+  margin-bottom: 16px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- index cards ---------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 28px 26px 24px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 18px 40px -34px rgba(10, 27, 63, 0.5);
+  transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px -30px rgba(10, 27, 63, 0.45);
+}
+
+.cardNo {
+  color: var(--gold-600);
+  font-family: var(--font-latin);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.cardTitle {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cardTitle a:hover {
+  color: var(--gold-700);
+}
+
+.cardTagline {
+  color: var(--gold-700);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cardSummary {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.cardLink {
+  margin-top: auto;
+  padding-top: 10px;
+  color: var(--ink-700);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cardLink:hover {
+  color: var(--gold-700);
+}
+
+/* ---------- detail lists ---------- */
+
+.dimensionList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 28px;
+}
+
+.dimensionList li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--ink-700);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.dimensionList li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background: linear-gradient(135deg, #e7c48c 0%, #c89855 100%);
+  transform: rotate(45deg);
+}
+
+.specList {
+  border-top: 1px solid var(--line);
+}
+
+.specRow {
+  display: grid;
+  grid-template-columns: minmax(120px, 200px) minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.specRow dt {
+  color: var(--ink-700);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.specRow dd {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* ---------- FAQ ---------- */
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 860px;
+}
+
+.faqItem {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  padding: 4px 20px;
+}
+
+.faqQuestion {
+  padding: 14px 0;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faqQuestion::-webkit-details-marker {
+  display: none;
+}
+
+.faqQuestion::after {
+  content: "+";
+  float: right;
+  color: var(--gold-600);
+  font-weight: 700;
+}
+
+.faqItem[open] .faqQuestion::after {
+  content: "–";
+}
+
+.faqAnswer {
+  padding: 0 0 16px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* ---------- CTA ---------- */
+
+.ctaSection {
+  padding: 64px 0 88px;
+  text-align: center;
+  color: #f4f1ea;
+  background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-850) 100%);
+}
+
+.ctaTitle {
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+}
+
+.rootEn .ctaTitle {
+  font-family: var(--en-display);
+}
+
+.ctaBody {
+  max-width: 62ch;
+  margin: 14px auto 26px;
+  color: rgba(240, 236, 228, 0.76);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero {
+    padding-top: 112px;
+  }
+  .rootEn .hero {
+    padding-top: 108px;
+  }
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dimensionList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .specRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .section {
+    padding: 52px 0;
+  }
+  .hero {
+    padding: 96px 0 48px;
+  }
+  .rootEn .hero {
+    padding-top: 92px;
+  }
+}

@@ -1,0 +1,3509 @@
+{
+  "meta": {
+    "source": "/Users/anmingyu/ai/1通丝路/02-国内站-桌面端设计稿.png",
+    "canvas": {
+      "width": 1413,
+      "height": 3827,
+      "scale": "1x",
+      "mode": "RGB"
+    },
+    "page_center_x": 706.5,
+    "units": "absolute design px at 1413 canvas width",
+    "method": "PIL/NumPy pixel scans: row/column background transitions, ink bboxes vs local bg, corner-curvature circle fits, median color sampling on flat patches; text read from 2x-6x LANCZOS crops",
+    "scale_note": "1413 = 1440 x 0.98125; multiply all px by 1.0191 to re-base on a 1440 grid",
+    "caveat": "raster mock; 1-2 level grain noise; headings use inconsistent ink colors (navy vs near-black); AI-card status strings are visually garbled in source"
+  },
+  "sections": [
+    {
+      "id": "nav",
+      "name": "Nav",
+      "y_top": 0,
+      "y_bottom": 82,
+      "height": 83,
+      "bg": [
+        "#FBFBFB",
+        "#FCFCFC"
+      ],
+      "bg_note": "near-white, faint vertical lightening; 1px lighter row at y=82",
+      "corners": "square",
+      "content_x": [
+        56,
+        1355
+      ]
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "y_top": 83,
+      "y_bottom": 703,
+      "height": 621,
+      "bg_base": "#071630",
+      "bg_note": "dark navy; radial blue bloom #123360 centered ~x950-1050 y110-500",
+      "corners": "square",
+      "content_x": [
+        74,
+        1344
+      ]
+    },
+    {
+      "id": "ai_panel",
+      "name": "AI capability panel",
+      "y_top": 678,
+      "y_bottom": 1018,
+      "height": 341,
+      "bg": [
+        "#FDFDFE",
+        "#F4F4F7",
+        "#EFEFF4"
+      ],
+      "corners": {
+        "top_left": 40,
+        "top_right": 40,
+        "bottom": 0
+      },
+      "overlap_with_hero_px": 25,
+      "content_x": [
+        54,
+        1359
+      ]
+    },
+    {
+      "id": "categories",
+      "name": "4 categories",
+      "y_top": 1019,
+      "y_bottom": 1667,
+      "height": 649,
+      "bg": "#F7F7F9",
+      "content_x": [
+        61,
+        1351
+      ],
+      "content_width": 1290
+    },
+    {
+      "id": "tools",
+      "name": "Tools",
+      "y_top": 1668,
+      "y_bottom": 2138,
+      "height": 471,
+      "bg": [
+        "#F4F4F7",
+        "#F0F0F4"
+      ],
+      "content_x": [
+        94,
+        1317
+      ],
+      "content_width": 1223
+    },
+    {
+      "id": "guides",
+      "name": "Guides",
+      "y_top": 2139,
+      "y_bottom": 2610,
+      "height": 472,
+      "bg": [
+        "#F9F9FA",
+        "#FBFBFB"
+      ],
+      "content_x": [
+        91,
+        1320
+      ],
+      "content_width": 1229
+    },
+    {
+      "id": "cooperation",
+      "name": "Dark cooperation",
+      "y_top": 2611,
+      "y_bottom": 3372,
+      "height": 762,
+      "bg": [
+        "#091428",
+        "#0F192D",
+        "#13233C"
+      ],
+      "corners": {
+        "top_left": 24,
+        "top_right": 24
+      },
+      "content_x": [
+        164,
+        1237
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "y_top": 3373,
+      "y_bottom": 3827,
+      "height": 455,
+      "bg": [
+        "#12223C",
+        "#0D1A32"
+      ],
+      "corners": "square",
+      "content_x": [
+        88,
+        1330
+      ]
+    }
+  ],
+  "global": {
+    "max_content_width": 1290,
+    "max_content_width_section": "categories",
+    "grids": {
+      "categories": {
+        "cols": 4,
+        "card_width": 301,
+        "gap": 31,
+        "content": [
+          61,
+          1351
+        ]
+      },
+      "tools": {
+        "cols": 3,
+        "card_width": 391,
+        "gap": 27,
+        "content": [
+          94,
+          1317
+        ]
+      },
+      "guides": {
+        "cols": 4,
+        "card_width": 289,
+        "gap": 26,
+        "content": [
+          91,
+          1320
+        ]
+      },
+      "cooperation_cards": {
+        "cols": 3,
+        "card_width": 343,
+        "gap": 25,
+        "content": [
+          164,
+          1237
+        ]
+      },
+      "ai_panel": {
+        "cols": 4,
+        "dividers_x": [
+          387,
+          708,
+          1020
+        ],
+        "content": [
+          54,
+          1359
+        ]
+      },
+      "footer_values": {
+        "cols": 4,
+        "icon_x": [
+          126,
+          441,
+          753,
+          1059
+        ],
+        "dividers_x": [
+          390,
+          706,
+          1010
+        ]
+      }
+    },
+    "section_separators": [
+      {
+        "y": 83,
+        "type": "dark_start",
+        "color": "#071630"
+      },
+      {
+        "y": 678,
+        "type": "rounded_top_panel",
+        "radius": 40
+      },
+      {
+        "y": 1019,
+        "type": "bg_change",
+        "from": "#EFEFF4",
+        "to": "#F7F7F9"
+      },
+      {
+        "y": 1668,
+        "type": "bg_change",
+        "from": "#F7F7F9",
+        "to": "#F4F4F7"
+      },
+      {
+        "y": 2139,
+        "type": "bg_change",
+        "from": "#F4F4F7",
+        "to": "#FCFBFB"
+      },
+      {
+        "y": 2611,
+        "type": "rounded_top_dark",
+        "radius": 24
+      },
+      {
+        "y": 3373,
+        "type": "dark_bg_change",
+        "from": "#424B5A",
+        "to": "#13223C"
+      }
+    ]
+  },
+  "palette": {
+    "navy_900": {
+      "hex": "#0B1A3A",
+      "alias": [
+        "#0B1D46",
+        "#171C3E",
+        "#17224C",
+        "#1D274D",
+        "#25283F"
+      ],
+      "usage": "logo, nav items, most headings, card titles"
+    },
+    "ink_black": {
+      "hex": "#080707",
+      "usage": "tools & guides section headings only (measured near-black)"
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "usage": "H1, coop heading, footer wordmark"
+    },
+    "gold_500": {
+      "hex": "#C5A175",
+      "usage": "diamonds, emblem, icon strokes, arrow buttons"
+    },
+    "gold_600": {
+      "hex": "#A97F52",
+      "usage": "CTA gradient right edge, wine glass icon"
+    },
+    "gold_200": {
+      "hex": "#E8DCC0",
+      "usage": "hero CTA label"
+    },
+    "gold_300": {
+      "hex": "#D2B898",
+      "usage": "coop subtitle / secondary link #DAC19F"
+    },
+    "gold_100": {
+      "hex": "#F2D8B4",
+      "usage": "CTA gradient highlight; trail core #FBE7C4"
+    },
+    "cream_rule": {
+      "hex": "#C6A585",
+      "usage": "section heading rules (#CEAF97 panel rules)"
+    },
+    "text_body": {
+      "hex": "#97969A",
+      "alias": [
+        "#A2A0A3",
+        "#ADACAE",
+        "#97979C"
+      ],
+      "usage": "card/panel descriptions"
+    },
+    "text_muted_dark": {
+      "hex": "#8A8D9A",
+      "usage": "footer sub captions"
+    },
+    "text_on_dark": {
+      "hex": "#B3B5BD",
+      "usage": "coop glass card desc"
+    },
+    "link_footer": {
+      "hex": "#B4B4C1",
+      "usage": "footer links"
+    },
+    "bg_nav": {
+      "hex": "#FCFCFC"
+    },
+    "bg_categories": {
+      "hex": "#F7F7F9"
+    },
+    "bg_tools": {
+      "hex": "#F4F4F7",
+      "secondary": "#F0F0F4"
+    },
+    "bg_guides": {
+      "hex": "#F9F9FA"
+    },
+    "card_light": {
+      "hex": [
+        "#FBFAFB",
+        "#F9F8F9"
+      ],
+      "categories_info": "#F6F6F6",
+      "guides_info": "#FAF9F9"
+    },
+    "panel_wash": {
+      "hex": [
+        "#FDFDFE",
+        "#F4F4F7",
+        "#EFEFF4"
+      ]
+    },
+    "dark_hero": {
+      "hex": "#071630",
+      "glow": "#123360"
+    },
+    "dark_coop": {
+      "hex": [
+        "#0A1428",
+        "#13233C"
+      ]
+    },
+    "dark_footer": {
+      "hex": [
+        "#12223C",
+        "#0D1A32"
+      ]
+    },
+    "cta_navy": {
+      "hex": "#242543",
+      "arrow_circle": "#172A46"
+    },
+    "violet": {
+      "top": "#8173F1",
+      "bottom": "#5F5CD9",
+      "usage": "AI send button"
+    },
+    "avatar_blue": {
+      "top": "#8491EE",
+      "bottom": "#3F68E8"
+    },
+    "status_dot": {
+      "row1": "#4D67C0",
+      "row2": "#849BD4"
+    },
+    "divider_footer": {
+      "hex": "#21334C"
+    }
+  },
+  "typography": {
+    "families": {
+      "cjk_headings": "Source Han Sans SC / Noto Sans SC Black-Heavy (or Alibaba PuHuiTi Heavy)",
+      "cjk_body": "Source Han Sans SC SemiBold / Regular",
+      "latin_caps": "Montserrat / Futura / Avenir Next (uppercase, wide tracking)"
+    },
+    "levels": [
+      {
+        "name": "h1",
+        "size": 66,
+        "weight": 900,
+        "tracking": 0,
+        "line_height": "1.0-1.05",
+        "sample_bbox_height": 63
+      },
+      {
+        "name": "section_heading_xl",
+        "size": 56,
+        "range": [
+          54,
+          58
+        ],
+        "weight": 900,
+        "tracking": 0
+      },
+      {
+        "name": "section_heading_l",
+        "size": 45,
+        "weight": 800
+      },
+      {
+        "name": "section_heading_coop",
+        "size": 44,
+        "weight": 900
+      },
+      {
+        "name": "footer_wordmark",
+        "size": 44,
+        "weight": 800
+      },
+      {
+        "name": "panel_heading",
+        "size": 28,
+        "weight": 700
+      },
+      {
+        "name": "coop_cta_label",
+        "size": 27,
+        "weight": 700
+      },
+      {
+        "name": "card_title",
+        "size": 24,
+        "range": [
+          23,
+          25
+        ],
+        "weight": 600
+      },
+      {
+        "name": "sub_heading",
+        "size": 24,
+        "weight": 700
+      },
+      {
+        "name": "subtitle",
+        "size": 21,
+        "range": [
+          20,
+          24
+        ],
+        "weight": 400
+      },
+      {
+        "name": "nav_button_link",
+        "size": 20,
+        "weight": 500
+      },
+      {
+        "name": "body",
+        "size": 16,
+        "weight": 400
+      },
+      {
+        "name": "small",
+        "size": 14,
+        "range": [
+          14,
+          15
+        ],
+        "weight": 400
+      },
+      {
+        "name": "eyebrow_caps",
+        "size": 15,
+        "weight": 500,
+        "tracking": 2.5,
+        "tracking_range": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "logo_caps",
+        "size": 13,
+        "range": [
+          12,
+          14
+        ],
+        "weight": 500,
+        "tracking": 2,
+        "tracking_range": [
+          1.5,
+          2.5
+        ]
+      }
+    ],
+    "derivation": "CJK ink height / font-size = 0.93 (PingFang SC calibration), ink width for N CJK chars = N*0.945*fs; Latin cap height / fs = 0.72"
+  },
+  "nav": {
+    "height": 83,
+    "bg": {
+      "top": "#FBFBFB",
+      "bottom": "#FCFCFC"
+    },
+    "logo": {
+      "emblem": {
+        "bbox": [
+          56,
+          15,
+          90,
+          48
+        ],
+        "w": 35,
+        "h": 34,
+        "shape": "circle",
+        "color": "#C8A57A"
+      },
+      "wordmark": {
+        "text": "通丝路",
+        "bbox": [
+          100,
+          17,
+          201,
+          46
+        ],
+        "w": 102,
+        "h": 30,
+        "font_size": 34,
+        "weight": 800,
+        "color": "#0B1A3A"
+      },
+      "caps": {
+        "text": "TONG SILU GROUP",
+        "bbox": [
+          57,
+          53,
+          202,
+          62
+        ],
+        "w": 146,
+        "h": 10,
+        "font_size": 13,
+        "letter_spacing": 2,
+        "letter_spacing_range": [
+          1.5,
+          2.5
+        ],
+        "color": "#C3A787"
+      },
+      "lockup_bbox": [
+        56,
+        15,
+        202,
+        62
+      ]
+    },
+    "items": [
+      {
+        "label": "首页",
+        "bbox": [
+          385,
+          30,
+          421,
+          48
+        ],
+        "w": 37,
+        "active": true
+      },
+      {
+        "label": "道地中药材",
+        "bbox": [
+          464,
+          30,
+          559,
+          48
+        ],
+        "w": 96
+      },
+      {
+        "label": "宠物生活",
+        "bbox": [
+          602,
+          30,
+          676,
+          48
+        ],
+        "w": 75
+      },
+      {
+        "label": "精品红酒",
+        "bbox": [
+          717,
+          30,
+          793,
+          48
+        ],
+        "w": 77
+      },
+      {
+        "label": "臻品酒具",
+        "bbox": [
+          833,
+          30,
+          908,
+          48
+        ],
+        "w": 76
+      },
+      {
+        "label": "AI 智选",
+        "bbox": [
+          947,
+          30,
+          1008,
+          48
+        ],
+        "w": 62
+      },
+      {
+        "label": "关于我们",
+        "bbox": [
+          1048,
+          30,
+          1121,
+          48
+        ],
+        "w": 74
+      }
+    ],
+    "item_font": {
+      "size": 20,
+      "weight": 500,
+      "color": "#12203F",
+      "glyph_height": 19
+    },
+    "items_gap_px": 39,
+    "items_cluster": {
+      "x": [
+        385,
+        1121
+      ],
+      "center": 753,
+      "offset_from_page_center": 46.5
+    },
+    "active_underline": {
+      "x": [
+        384,
+        421
+      ],
+      "y": [
+        81,
+        82
+      ],
+      "height": 2,
+      "color": "#CA9763"
+    },
+    "icons": [
+      {
+        "name": "search",
+        "bbox": [
+          1274,
+          27,
+          1298,
+          51
+        ],
+        "size": [
+          25,
+          25
+        ],
+        "stroke": 2,
+        "color": "#0B1A3A"
+      },
+      {
+        "name": "user",
+        "bbox": [
+          1333,
+          26,
+          1355,
+          52
+        ],
+        "size": [
+          23,
+          27
+        ],
+        "stroke": 2,
+        "color": "#0B1A3A"
+      }
+    ],
+    "icon_gap": 35,
+    "right_margin": 58
+  },
+  "hero": {
+    "y_top": 83,
+    "y_bottom": 703,
+    "height": 621,
+    "bg_samples": {
+      "tl": "#07152D",
+      "tc": "#102443",
+      "tr": "#0A162D",
+      "ml": "#071630",
+      "glow_core": "#123360",
+      "bl": "#0A162D",
+      "bc": "#17294D"
+    },
+    "artwork": {
+      "earth": {
+        "center": [
+          1016,
+          472
+        ],
+        "radius": 362,
+        "bbox_visible": [
+          654,
+          110,
+          1378,
+          834
+        ],
+        "top_y": 110,
+        "left_limb_x": 654,
+        "occluded_by": "AI card (x>=1344), city skyline (y>=500), light panel (y>=678)"
+      },
+      "city_skyline": {
+        "bbox_estimate": [
+          560,
+          500,
+          1250,
+          690
+        ],
+        "bright_band_y": [
+          560,
+          600
+        ]
+      },
+      "gold_constellation": {
+        "nodes": [
+          [
+            125,
+            620
+          ],
+          [
+            295,
+            645
+          ],
+          [
+            520,
+            675
+          ],
+          [
+            700,
+            680
+          ]
+        ],
+        "band_y": [
+          560,
+          690
+        ]
+      },
+      "gold_orbit_rings": {
+        "x": [
+          1100,
+          1413
+        ],
+        "y": [
+          200,
+          560
+        ],
+        "bright_arc_y": [
+          250,
+          480
+        ]
+      },
+      "gold_trail_band": {
+        "y": [
+          586,
+          602
+        ],
+        "x": [
+          640,
+          1250
+        ],
+        "brightest": [
+          1160,
+          570
+        ]
+      }
+    },
+    "eyebrow": {
+      "text": "TECH-POWERED GLOBAL SOURCING",
+      "bbox": [
+        76,
+        210,
+        411,
+        221
+      ],
+      "rel_y": [
+        127,
+        138
+      ],
+      "width": 336,
+      "height": 12,
+      "font_size": 15,
+      "weight": 500,
+      "letter_spacing": 2.5,
+      "letter_spacing_range": [
+        2,
+        3
+      ],
+      "color": "#E6D2AE",
+      "brightest": "#FAE0BA",
+      "align": "left"
+    },
+    "eyebrow_rule": {
+      "bbox": [
+        76,
+        235,
+        120,
+        236
+      ],
+      "w": 45,
+      "h": 2,
+      "color": "#D8C8A8"
+    },
+    "h1": {
+      "text": "用算法甄选全球好物",
+      "bbox": [
+        75,
+        255,
+        664,
+        318
+      ],
+      "rel_y": [
+        172,
+        235
+      ],
+      "width": 590,
+      "height": 63,
+      "chars": 9,
+      "char_advance": 65.4,
+      "font_size": 66,
+      "weight": 900,
+      "color": "#FFFFFF",
+      "letter_spacing": 0,
+      "align": "left"
+    },
+    "subtitle": {
+      "lines": [
+        {
+          "text": "通丝路集团 · 以数据与技术连接道地药材、宠物生活、",
+          "bbox": [
+            75,
+            349,
+            559,
+            368
+          ],
+          "rel_y": [
+            266,
+            285
+          ]
+        },
+        {
+          "text": "精品红酒与臻品酒具",
+          "bbox": [
+            74,
+            382,
+            274,
+            402
+          ],
+          "rel_y": [
+            299,
+            319
+          ]
+        }
+      ],
+      "font_size": 20.5,
+      "font_size_range": [
+        20,
+        21
+      ],
+      "weight": 400,
+      "line_height": 33,
+      "color": "#E8D8BE",
+      "brightest": "#F8DDB8",
+      "align": "left"
+    },
+    "primary_cta": {
+      "bbox": [
+        73,
+        455,
+        305,
+        508
+      ],
+      "rel_y": [
+        372,
+        425
+      ],
+      "width": 233,
+      "height": 54,
+      "radius": 27,
+      "border": {
+        "width": 1,
+        "color": "#C8A884"
+      },
+      "fill_gradient": [
+        "#101E37",
+        "#1D2D47"
+      ],
+      "label": {
+        "text": "体验 AI 智选助手",
+        "bbox": [
+          105,
+          473,
+          247,
+          490
+        ],
+        "font_size": 20,
+        "weight": 500,
+        "color": "#E8DCC0"
+      },
+      "arrow": {
+        "bbox": [
+          263,
+          478,
+          275,
+          486
+        ],
+        "size": 12,
+        "color": "#D9B87F"
+      }
+    },
+    "text_link": {
+      "text": "浏览品类",
+      "bbox": [
+        339,
+        472,
+        415,
+        489
+      ],
+      "font_size": 20,
+      "color": "#E4E0D2",
+      "underline": {
+        "y": 500,
+        "x": [
+          339,
+          415
+        ],
+        "height": 1,
+        "color": "rgba(255,255,255,0.6)"
+      },
+      "gap_from_cta": 34
+    },
+    "ai_card": {
+      "bbox": [
+        971,
+        224,
+        1344,
+        621
+      ],
+      "rel_y": [
+        141,
+        538
+      ],
+      "width": 374,
+      "height": 398,
+      "radius": 22,
+      "fill": [
+        "#E9EBF3",
+        "#F2F3F8"
+      ],
+      "fill_note": "translucent white over artwork; blue tint top-right #E2ECF9",
+      "border": {
+        "width": 1,
+        "color": "rgba(255,255,255,0.55)"
+      },
+      "shadow": "0 24px 60px rgba(0,0,0,0.35)",
+      "padding_left": 21,
+      "avatar": {
+        "bbox": [
+          992,
+          249,
+          1043,
+          302
+        ],
+        "diameter": 52,
+        "gradient": [
+          "#8491EE",
+          "#3F68E8"
+        ]
+      },
+      "title": {
+        "text": "AI 智选助手",
+        "bbox": [
+          1059,
+          254,
+          1170,
+          274
+        ],
+        "font_size": 22,
+        "weight": 700,
+        "color": "#12153A",
+        "segments": [
+          {
+            "t": "AI",
+            "x": [
+              1059,
+              1077
+            ]
+          },
+          {
+            "t": "智选助手",
+            "x": [
+              1087,
+              1170
+            ]
+          }
+        ]
+      },
+      "dots": {
+        "bbox": [
+          1300,
+          259,
+          1319,
+          262
+        ],
+        "count": 3,
+        "dot_diameter": 4,
+        "gap": 4,
+        "color": "#A9A8B0"
+      },
+      "subtitle": {
+        "text": "7×24小时在线，为你推荐更合适的选择",
+        "bbox": [
+          1058,
+          286,
+          1289,
+          298
+        ],
+        "font_size": 14,
+        "color": "#83889E"
+      },
+      "bubble": {
+        "bbox": [
+          992,
+          327,
+          1323,
+          408
+        ],
+        "width": 332,
+        "height": 82,
+        "radius": 16,
+        "fill": "#FAFAFC",
+        "shadow": "0 8px 20px rgba(20,30,60,.08)"
+      },
+      "bubble_text": [
+        {
+          "text": "送长辈、预算300、不辣口的红酒，",
+          "bbox": [
+            1011,
+            347,
+            1259,
+            363
+          ],
+          "font_size": 17,
+          "weight": 500,
+          "color": "#40445E"
+        },
+        {
+          "text": "为你智能推荐...",
+          "bbox": [
+            1011,
+            373,
+            1121,
+            388
+          ],
+          "font_size": 17
+        }
+      ],
+      "bubble_line_height": 26,
+      "wine_icon": {
+        "bbox": [
+          1287,
+          372,
+          1303,
+          396
+        ],
+        "size": [
+          17,
+          25
+        ],
+        "color": "#B08A5C"
+      },
+      "status_rows": [
+        {
+          "dot": {
+            "bbox": [
+              1007,
+              435,
+              1011,
+              439
+            ],
+            "diameter": 5,
+            "color": "#4D67C0"
+          },
+          "text": "正在为你分析需求...",
+          "text_bbox": [
+            1020,
+            430,
+            1141,
+            443
+          ],
+          "color": "#A2ADC6",
+          "opacity": "100%"
+        },
+        {
+          "dot": {
+            "bbox": [
+              1007,
+              473,
+              1011,
+              477
+            ],
+            "color": "#849BD4"
+          },
+          "text": "正在语言人析需求...",
+          "text_bbox": [
+            1021,
+            468,
+            1140,
+            480
+          ],
+          "color": "#BBC1D2",
+          "opacity": "~55%"
+        },
+        {
+          "dot": {
+            "color": "#C9CFE0"
+          },
+          "text": "正在为你你分需求...",
+          "text_bbox": [
+            1021,
+            506,
+            1140,
+            517
+          ],
+          "color": "#D2D6E2",
+          "opacity": "~30%"
+        }
+      ],
+      "status_font_size": 14,
+      "status_row_pitch": 38,
+      "status_dividers": [
+        {
+          "y": 455,
+          "x": [
+            1003,
+            1190
+          ],
+          "color": "#E5E9F1"
+        },
+        {
+          "y": 492,
+          "color": "#E5E9F1"
+        }
+      ],
+      "input_pill": {
+        "bbox": [
+          992,
+          543,
+          1324,
+          599
+        ],
+        "width": 333,
+        "height": 57,
+        "radius": 28.5,
+        "fill": "#FEFDFD",
+        "shadow_below": "#DDDDE8"
+      },
+      "placeholder": {
+        "text": "告诉我你的需求...",
+        "bbox": [
+          1011,
+          564,
+          1130,
+          577
+        ],
+        "font_size": 16,
+        "color": "#A6A4B6"
+      },
+      "send_button": {
+        "bbox": [
+          1275,
+          551,
+          1317,
+          593
+        ],
+        "diameter": 43,
+        "gradient": [
+          "#8173F1",
+          "#5F5CD9"
+        ],
+        "icon": "white paper plane",
+        "right_inset": 7
+      }
+    }
+  },
+  "ai_panel": {
+    "y_top": 678,
+    "y_bottom": 1018,
+    "height": 341,
+    "radius": {
+      "top_left": 40,
+      "top_right": 40,
+      "method": "corner offsets 29/25/20/14/6/2/0 at x=0/2/5/10/20/30/40; circle fit 40.7-41.5"
+    },
+    "bg": {
+      "top_left": "#FBFAFA",
+      "top_right": "#EFF0F5",
+      "bottom_left": "#F5F5F7",
+      "bottom_right": "#F2F3F7",
+      "gradient": [
+        "#FDFDFE",
+        "#F4F4F7",
+        "#EFEFF4"
+      ]
+    },
+    "heading": {
+      "text": "AI 智选助手 · 7×24 为你选对好物",
+      "bbox": [
+        491,
+        735,
+        921,
+        761
+      ],
+      "rel_y": [
+        57,
+        83
+      ],
+      "width": 431,
+      "height": 27,
+      "font_size": 28,
+      "weight": 700,
+      "color": "#0E1844",
+      "center_x": 706,
+      "segments": [
+        {
+          "t": "AI",
+          "x": [
+            491,
+            517
+          ]
+        },
+        {
+          "t": "智选助手",
+          "x": [
+            531,
+            638
+          ]
+        },
+        {
+          "t": "·",
+          "x": [
+            653,
+            657
+          ]
+        },
+        {
+          "t": "7×24",
+          "x": [
+            673,
+            744
+          ]
+        },
+        {
+          "t": "为你选对好物",
+          "x": [
+            757,
+            921
+          ]
+        }
+      ]
+    },
+    "rules": {
+      "left": {
+        "x": [
+          406,
+          465
+        ],
+        "y": [
+          747,
+          748
+        ],
+        "height": 2,
+        "color": "#C6A585"
+      },
+      "right": {
+        "x": [
+          947,
+          1009
+        ],
+        "y": [
+          747,
+          748
+        ],
+        "color": "#C6A585"
+      },
+      "gap_to_text": 26
+    },
+    "dividers": {
+      "x": [
+        387,
+        708,
+        1020
+      ],
+      "y": [
+        795,
+        950
+      ],
+      "width": 1,
+      "color": "#F0F0F3"
+    },
+    "columns": [
+      {
+        "i": 1,
+        "circle": {
+          "bbox": [
+            178,
+            797,
+            262,
+            878
+          ],
+          "diameter": 82,
+          "center": [
+            220,
+            838
+          ],
+          "fill": "#FAFAFB",
+          "ring": "#F0F0F2"
+        },
+        "icon": {
+          "bbox": [
+            197,
+            819,
+            244,
+            857
+          ]
+        },
+        "title": {
+          "text": "智能导购",
+          "bbox": [
+            175,
+            898,
+            266,
+            919
+          ]
+        },
+        "desc": {
+          "text": "自然语言说需求，一键匹配",
+          "bbox": [
+            127,
+            935,
+            316,
+            951
+          ],
+          "width": 190
+        }
+      },
+      {
+        "i": 2,
+        "circle": {
+          "center": [
+            548,
+            838
+          ],
+          "diameter": 82
+        },
+        "icon": {
+          "bbox": [
+            528,
+            819,
+            569,
+            857
+          ]
+        },
+        "title": {
+          "text": "个性匹配",
+          "bbox": [
+            502,
+            898,
+            594,
+            919
+          ]
+        },
+        "desc": {
+          "text": "按场景人群偏好推荐",
+          "bbox": [
+            476,
+            935,
+            619,
+            951
+          ],
+          "width": 144
+        }
+      },
+      {
+        "i": 3,
+        "circle": {
+          "center": [
+            864,
+            838
+          ],
+          "diameter": 82
+        },
+        "icon": {
+          "bbox": [
+            846,
+            815,
+            882,
+            862
+          ]
+        },
+        "title": {
+          "text": "品鉴科普",
+          "bbox": [
+            819,
+            898,
+            909,
+            919
+          ]
+        },
+        "desc": {
+          "text": "产地工艺年份口感解读",
+          "bbox": [
+            783,
+            935,
+            944,
+            951
+          ],
+          "width": 162
+        }
+      },
+      {
+        "i": 4,
+        "circle": {
+          "center": [
+            1179,
+            838
+          ],
+          "diameter": 82
+        },
+        "icon": {
+          "bbox": [
+            1159,
+            820,
+            1201,
+            856
+          ]
+        },
+        "title": {
+          "text": "养护咨询",
+          "bbox": [
+            1134,
+            898,
+            1224,
+            919
+          ]
+        },
+        "desc": {
+          "text": "喂养与保存方法答疑",
+          "bbox": [
+            1107,
+            935,
+            1252,
+            951
+          ],
+          "width": 146
+        }
+      }
+    ],
+    "title_style": {
+      "font_size": 24,
+      "weight": 700,
+      "color": "#171C3E",
+      "y": [
+        898,
+        919
+      ]
+    },
+    "desc_style": {
+      "font_size": 16,
+      "weight": 400,
+      "color": "#97979C",
+      "y": [
+        935,
+        951
+      ]
+    },
+    "icon_color": [
+      "#B08A5C",
+      "#C9A57A"
+    ]
+  },
+  "categories": {
+    "y_top": 1019,
+    "y_bottom": 1667,
+    "height": 649,
+    "bg": "#F7F7F9",
+    "heading": {
+      "text": "四大品类 品质矩阵",
+      "bbox": [
+        478,
+        1088,
+        939,
+        1140
+      ],
+      "rel_y": [
+        69,
+        121
+      ],
+      "width": 461,
+      "height": 53,
+      "font_size": 56,
+      "range": [
+        54,
+        58
+      ],
+      "weight": 900,
+      "color": "#0B1D46",
+      "center_x": 708.5,
+      "words": [
+        {
+          "t": "四大品类",
+          "x": [
+            478,
+            710
+          ],
+          "w": 232
+        },
+        {
+          "t": "品质矩阵",
+          "x": [
+            721,
+            939
+          ],
+          "w": 218
+        }
+      ],
+      "word_gap": 11
+    },
+    "diamonds": [
+      {
+        "bbox": [
+          426,
+          1109,
+          439,
+          1121
+        ],
+        "center": [
+          432,
+          1115
+        ],
+        "color": "#C5A175"
+      },
+      {
+        "bbox": [
+          975,
+          1109,
+          988,
+          1121
+        ],
+        "center": [
+          981,
+          1115
+        ],
+        "color": "#C5A175"
+      }
+    ],
+    "gold_rules": [
+      {
+        "x": [
+          300,
+          420
+        ],
+        "y": [
+          1114,
+          1115
+        ],
+        "note": "gradient fading outward"
+      },
+      {
+        "x": [
+          998,
+          1110
+        ],
+        "y": [
+          1114,
+          1115
+        ]
+      }
+    ],
+    "subtitle": {
+      "text": "从道地药材到餐桌酒具，全链路甄选全球好物",
+      "bbox": [
+        500,
+        1163,
+        911,
+        1181
+      ],
+      "rel_y": [
+        144,
+        162
+      ],
+      "font_size": 21,
+      "color": "#767680"
+    },
+    "cards": [
+      {
+        "i": 1,
+        "bbox": [
+          61,
+          1222,
+          361,
+          1629
+        ],
+        "w": 301,
+        "h": 407,
+        "gap_after": 29,
+        "radius": 16,
+        "image": {
+          "bbox": [
+            61,
+            1222,
+            361,
+            1521
+          ],
+          "h": 299
+        },
+        "info_h": 108,
+        "number": "01",
+        "badge": {
+          "bbox": [
+            82,
+            1246,
+            121,
+            1285
+          ],
+          "diameter": 40,
+          "fill": "#F2EEEC",
+          "number_color": "#A6A19E"
+        },
+        "gold_icon": {
+          "bbox": [
+            306,
+            1250,
+            335,
+            1284
+          ]
+        },
+        "title": {
+          "text": "道地中药材",
+          "bbox": [
+            84,
+            1546,
+            199,
+            1567
+          ]
+        },
+        "desc": {
+          "text": "溯源产地 · 匠心甄选",
+          "bbox": [
+            83,
+            1583,
+            227,
+            1597
+          ]
+        }
+      },
+      {
+        "i": 2,
+        "bbox": [
+          390,
+          1222,
+          691,
+          1629
+        ],
+        "w": 302,
+        "h": 407,
+        "gap_after": 33,
+        "radius": 16,
+        "number": "02",
+        "gold_icon": {
+          "bbox": [
+            634,
+            1252,
+            667,
+            1281
+          ]
+        },
+        "title": {
+          "text": "宠物生活",
+          "bbox": [
+            414,
+            1546,
+            506,
+            1567
+          ]
+        },
+        "desc": {
+          "text": "科学喂养 · 陪伴成长",
+          "bbox": [
+            413,
+            1583,
+            557,
+            1597
+          ]
+        }
+      },
+      {
+        "i": 3,
+        "bbox": [
+          724,
+          1222,
+          1019,
+          1629
+        ],
+        "w": 296,
+        "h": 407,
+        "gap_after": 32,
+        "radius": 16,
+        "number": "03",
+        "gold_icon": {
+          "bbox": [
+            972,
+            1250,
+            993,
+            1284
+          ]
+        },
+        "title": {
+          "text": "精品红酒",
+          "bbox": [
+            745,
+            1546,
+            837,
+            1567
+          ]
+        },
+        "desc": {
+          "text": "丝路酒庄 · 年份陈酿",
+          "bbox": [
+            744,
+            1583,
+            887,
+            1597
+          ]
+        }
+      },
+      {
+        "i": 4,
+        "bbox": [
+          1051,
+          1222,
+          1351,
+          1629
+        ],
+        "w": 301,
+        "h": 407,
+        "radius": 16,
+        "number": "04",
+        "gold_icon": {
+          "bbox": [
+            1300,
+            1250,
+            1321,
+            1284
+          ]
+        },
+        "title": {
+          "text": "臻品酒具",
+          "bbox": [
+            1075,
+            1546,
+            1167,
+            1567
+          ]
+        },
+        "desc": {
+          "text": "匠心工艺 · 品鉴搭配",
+          "bbox": [
+            1076,
+            1583,
+            1220,
+            1597
+          ]
+        }
+      }
+    ],
+    "card_style": {
+      "fill_info": "#F6F6F6",
+      "radius": 16,
+      "shadow": "0 10px 24px rgba(0,0,0,.06)",
+      "shadow_color": "#E9E8ED"
+    },
+    "title_style": {
+      "font_size": 24,
+      "weight": 600,
+      "color": "#17224C",
+      "y": [
+        1546,
+        1567
+      ],
+      "left_inset": 23
+    },
+    "desc_style": {
+      "font_size": 16,
+      "color": "#97969A",
+      "y": [
+        1583,
+        1597
+      ],
+      "left_inset": 22
+    }
+  },
+  "tools": {
+    "y_top": 1668,
+    "y_bottom": 2138,
+    "height": 471,
+    "bg": [
+      "#F4F4F7",
+      "#F0F0F4"
+    ],
+    "heading": {
+      "text": "技术驱动的选品与体验",
+      "bbox": [
+        479,
+        1712,
+        927,
+        1753
+      ],
+      "rel_y": [
+        44,
+        85
+      ],
+      "width": 448,
+      "height": 42,
+      "font_size": 45,
+      "weight": 800,
+      "color": "#080707",
+      "center_x": 703
+    },
+    "subtitle": {
+      "text": "自研算法与工具，让每一次选择有依据",
+      "bbox": [
+        516,
+        1780,
+        894,
+        1800
+      ],
+      "rel_y": [
+        112,
+        132
+      ],
+      "font_size": 21,
+      "color": "#949295"
+    },
+    "cards": [
+      {
+        "i": 1,
+        "bbox": [
+          94,
+          1831,
+          484,
+          2102
+        ],
+        "w": 391,
+        "h": 272,
+        "gap_after": 27,
+        "radius": 20,
+        "center_x": 289,
+        "icon_circle": {
+          "bbox": [
+            249,
+            1855,
+            329,
+            1931
+          ],
+          "diameter": 80,
+          "ring": "#DFC8AA"
+        },
+        "title": {
+          "text": "红酒配餐配杯推荐器",
+          "bbox": [
+            182,
+            1949,
+            395,
+            1971
+          ]
+        },
+        "desc": {
+          "text": "输入菜系口味预算，智能匹配酒款与杯型",
+          "bbox": [
+            134,
+            1988,
+            443,
+            2005
+          ]
+        },
+        "arrow": {
+          "bbox": [
+            265,
+            2031,
+            313,
+            2078
+          ],
+          "diameter": 48,
+          "gradient": [
+            "#CCA779",
+            "#BD9466"
+          ]
+        }
+      },
+      {
+        "i": 2,
+        "bbox": [
+          511,
+          1831,
+          900,
+          2102
+        ],
+        "w": 390,
+        "h": 272,
+        "gap_after": 27,
+        "radius": 20,
+        "center_x": 705.5,
+        "icon_circle": {
+          "diameter": 80
+        },
+        "title": {
+          "text": "好物匹配引擎",
+          "bbox": [
+            635,
+            1949,
+            775,
+            1970
+          ]
+        },
+        "desc": {
+          "text": "多维度标签匹配，个性推荐组合",
+          "bbox": [
+            585,
+            1988,
+            826,
+            2005
+          ]
+        },
+        "arrow": {
+          "diameter": 48
+        }
+      },
+      {
+        "i": 3,
+        "bbox": [
+          927,
+          1831,
+          1317,
+          2102
+        ],
+        "w": 391,
+        "h": 272,
+        "radius": 20,
+        "center_x": 1122,
+        "icon_circle": {
+          "diameter": 80
+        },
+        "title": {
+          "text": "溯源品鉴知识库",
+          "bbox": [
+            1039,
+            1949,
+            1204,
+            1970
+          ]
+        },
+        "desc": {
+          "text": "产地工艺年份储存结构化解读",
+          "bbox": [
+            1010,
+            1988,
+            1234,
+            2005
+          ]
+        },
+        "arrow": {
+          "diameter": 48
+        }
+      }
+    ],
+    "card_style": {
+      "fill": [
+        "#FCFBFC",
+        "#F9F8F9"
+      ],
+      "radius": 20,
+      "shadow_color": "#E6E6EA",
+      "shadow": "0 12px 28px rgba(0,0,0,.06)"
+    },
+    "title_style": {
+      "font_size": 24,
+      "weight": 600,
+      "color": "#1D274D",
+      "y": [
+        1949,
+        1971
+      ]
+    },
+    "desc_style": {
+      "font_size": 16,
+      "color": "#ADACAE",
+      "y": [
+        1988,
+        2005
+      ]
+    },
+    "icon_color": [
+      "#B08A5C",
+      "#C9A57A"
+    ]
+  },
+  "guides": {
+    "y_top": 2139,
+    "y_bottom": 2610,
+    "height": 472,
+    "bg": [
+      "#F9F9FA",
+      "#FBFBFB"
+    ],
+    "heading": {
+      "text": "选购指南与榜单",
+      "bbox": [
+        548,
+        2179,
+        862,
+        2221
+      ],
+      "rel_y": [
+        40,
+        82
+      ],
+      "width": 315,
+      "height": 42,
+      "font_size": 45,
+      "weight": 800,
+      "color": "#080707",
+      "center_x": 705
+    },
+    "subtitle": {
+      "text": "专业榜单与实用指南，让选择更简单",
+      "bbox": [
+        539,
+        2245,
+        874,
+        2263
+      ],
+      "rel_y": [
+        106,
+        124
+      ],
+      "font_size": 21,
+      "color": "#97979A"
+    },
+    "cards": [
+      {
+        "i": 1,
+        "bbox": [
+          91,
+          2297,
+          376,
+          2574
+        ],
+        "w": 289,
+        "h": 277,
+        "gap_after": 26,
+        "radius": 14,
+        "image": {
+          "bbox": [
+            91,
+            2297,
+            376,
+            2478
+          ],
+          "h": 181
+        },
+        "info_h": 96,
+        "title": {
+          "text": "红酒性价比榜",
+          "bbox": [
+            114,
+            2499,
+            246,
+            2519
+          ]
+        },
+        "desc": {
+          "text": "年份产区与口碑横评",
+          "bbox": [
+            113,
+            2533,
+            269,
+            2549
+          ]
+        }
+      },
+      {
+        "i": 2,
+        "bbox": [
+          402,
+          2297,
+          692,
+          2574
+        ],
+        "w": 289,
+        "h": 277,
+        "gap_after": 26,
+        "radius": 14,
+        "title": {
+          "text": "道地药材溯源指南",
+          "bbox": [
+            425,
+            2499,
+            603,
+            2519
+          ]
+        },
+        "desc": {
+          "text": "产地等级与工艺解读",
+          "bbox": [
+            424,
+            2533,
+            580,
+            2550
+          ]
+        }
+      },
+      {
+        "i": 3,
+        "bbox": [
+          718,
+          2297,
+          1006,
+          2574
+        ],
+        "w": 289,
+        "h": 277,
+        "gap_after": 27,
+        "radius": 14,
+        "title": {
+          "text": "宠物喂养建议",
+          "bbox": [
+            741,
+            2499,
+            874,
+            2519
+          ]
+        },
+        "desc": {
+          "text": "按年龄体重科学喂养",
+          "bbox": [
+            740,
+            2533,
+            897,
+            2549
+          ]
+        }
+      },
+      {
+        "i": 4,
+        "bbox": [
+          1033,
+          2297,
+          1320,
+          2574
+        ],
+        "w": 289,
+        "h": 277,
+        "radius": 14,
+        "title": {
+          "text": "酒具搭配知识",
+          "bbox": [
+            1055,
+            2499,
+            1188,
+            2519
+          ]
+        },
+        "desc": {
+          "text": "杯型选择与保养方法",
+          "bbox": [
+            1054,
+            2532,
+            1212,
+            2549
+          ]
+        }
+      }
+    ],
+    "card_style": {
+      "fill_info": "#FAF9F9",
+      "radius": 14,
+      "shadow_color": "#E7E8EA",
+      "shadow": "0 10px 22px rgba(0,0,0,.05)"
+    },
+    "title_style": {
+      "font_size": 23,
+      "weight": 600,
+      "color": "#25283F",
+      "y": [
+        2499,
+        2519
+      ],
+      "left_inset": 23
+    },
+    "desc_style": {
+      "font_size": 16,
+      "color": "#A2A0A3",
+      "y": [
+        2534,
+        2548
+      ]
+    }
+  },
+  "cooperation": {
+    "y_top": 2611,
+    "y_bottom": 3372,
+    "height": 762,
+    "radius": {
+      "top_left": 24,
+      "top_right": 24,
+      "range": [
+        20,
+        28
+      ]
+    },
+    "bg_samples": {
+      "10_2640": "#0A1527",
+      "700_2630": "#0D1B30",
+      "1400_2630": "#142742",
+      "10_3000": "#0B172B",
+      "1400_3000": "#1E304B",
+      "10_3350": "#141B2A",
+      "700_3350": "#26354D"
+    },
+    "bg_base": "#0A1428",
+    "star_density": {
+      "overall": 0.043,
+      "per_100px_band": {
+        "2612": 0.0708,
+        "2712": 0.0206,
+        "2812": 0.0389,
+        "2912": 0.0712,
+        "3012": 0.0204,
+        "3112": 0.0556,
+        "3212": 0.0283,
+        "3312": 0.0319
+      }
+    },
+    "artwork": {
+      "earth": {
+        "limb_enter": [
+          950,
+          2645
+        ],
+        "limb_exit_right_edge": [
+          1413,
+          2870
+        ],
+        "center_estimate": [
+          1500,
+          2900
+        ],
+        "radius_estimate": 560,
+        "note": "decorative; extends off-canvas right and behind cards"
+      },
+      "gold_orbit_trail": {
+        "y": [
+          2670,
+          2800
+        ],
+        "x": [
+          1080,
+          1413
+        ],
+        "nodes": [
+          [
+            1105,
+            2780
+          ],
+          [
+            1230,
+            2720
+          ],
+          [
+            1357,
+            2682
+          ]
+        ]
+      },
+      "rim_glow": [
+        "#3B5B86",
+        "#0F1E38"
+      ]
+    },
+    "gold_trails": {
+      "main_band": {
+        "y": [
+          3194,
+          3371
+        ],
+        "x": [
+          0,
+          1413
+        ],
+        "brightest": [
+          1250,
+          3300
+        ],
+        "ramp": [
+          "#6A5A45",
+          "#DAB48B",
+          "#FBE7C4"
+        ]
+      },
+      "secondary": [
+        {
+          "y": [
+            3121,
+            3163
+          ]
+        },
+        {
+          "y": [
+            3000,
+            3002
+          ]
+        }
+      ]
+    },
+    "heading": {
+      "text": "渠道合作 · 品牌与技术共建",
+      "bbox": [
+        435,
+        2667,
+        969,
+        2708
+      ],
+      "rel_y": [
+        56,
+        97
+      ],
+      "width": 535,
+      "height": 42,
+      "font_size": 44,
+      "weight": 900,
+      "color": "#FFFFFF",
+      "center_x": 702,
+      "segments": [
+        {
+          "t": "渠道合作",
+          "x": [
+            435,
+            609
+          ]
+        },
+        {
+          "t": "·",
+          "x": [
+            631,
+            639
+          ]
+        },
+        {
+          "t": "品牌与技术共建",
+          "x": [
+            663,
+            969
+          ]
+        }
+      ]
+    },
+    "subtitle": {
+      "text": "诚邀经销商、代理商、礼品团购与跨境渠道，共售通丝路产品与品牌",
+      "bbox": [
+        351,
+        2736,
+        1052,
+        2756
+      ],
+      "rel_y": [
+        125,
+        145
+      ],
+      "width": 702,
+      "font_size": 23,
+      "color": "#D2B898"
+    },
+    "cards": [
+      {
+        "i": 1,
+        "bbox": [
+          164,
+          2800,
+          507,
+          3002
+        ],
+        "w": 343,
+        "h": 202,
+        "gap_after": 25,
+        "radius": 14,
+        "center_x": 335.5,
+        "border": {
+          "width": 1,
+          "gradient": [
+            "#C9A97F",
+            "#8C7355"
+          ]
+        },
+        "fill": [
+          "#5A6070",
+          "#2F3847",
+          "#2C3647"
+        ],
+        "icon": {
+          "bbox": [
+            297,
+            2832,
+            367,
+            2879
+          ]
+        },
+        "title": {
+          "text": "经销商 / 代理商",
+          "bbox": [
+            253,
+            2900,
+            414,
+            2922
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "区域渠道分销，共享产品矩阵与",
+            "bbox": [
+              211,
+              2939,
+              458,
+              2955
+            ]
+          },
+          {
+            "text": "供货体系",
+            "bbox": [
+              300,
+              2963,
+              370,
+              2979
+            ]
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "bbox": [
+          532,
+          2800,
+          874,
+          3002
+        ],
+        "w": 342,
+        "h": 202,
+        "gap_after": 24,
+        "radius": 14,
+        "center_x": 703,
+        "icon": {
+          "bbox": [
+            677,
+            2828,
+            730,
+            2879
+          ]
+        },
+        "title": {
+          "text": "礼品团购 / 企业采购",
+          "bbox": [
+            601,
+            2900,
+            806,
+            2922
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "节日礼品、商务定制、礼盒套装",
+            "bbox": [
+              582,
+              2939,
+              824,
+              2955
+            ]
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "bbox": [
+          898,
+          2800,
+          1237,
+          3002
+        ],
+        "w": 339,
+        "h": 202,
+        "radius": 14,
+        "center_x": 1067.5,
+        "icon": {
+          "bbox": [
+            1032,
+            2827,
+            1105,
+            2881
+          ]
+        },
+        "title": {
+          "text": "跨境与线上渠道",
+          "bbox": [
+            989,
+            2900,
+            1148,
+            2922
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "直播间、社群、电商平台分销合作",
+            "bbox": [
+              939,
+              2939,
+              1197,
+              2956
+            ]
+          }
+        ]
+      }
+    ],
+    "card_title_style": {
+      "font_size": 23,
+      "weight": 600,
+      "color": "#EEEDEF",
+      "y": [
+        2900,
+        2922
+      ]
+    },
+    "card_desc_style": {
+      "font_size": 18,
+      "color": "#B3B5BD",
+      "line_height": 24
+    },
+    "features_heading": {
+      "text": "合作伙伴四大赋能",
+      "bbox": [
+        610,
+        3045,
+        800,
+        3066
+      ],
+      "rel_y": [
+        434,
+        455
+      ],
+      "font_size": 24,
+      "weight": 700,
+      "color": "#E9E7E9",
+      "center_x": 705,
+      "gold_dots": [
+        {
+          "bbox": [
+            581,
+            3053,
+            586,
+            3058
+          ],
+          "diameter": 6
+        },
+        {
+          "bbox": [
+            824,
+            3053,
+            829,
+            3058
+          ],
+          "diameter": 6
+        }
+      ],
+      "gold_rules": [
+        {
+          "x": [
+            380,
+            580
+          ],
+          "y": [
+            3055,
+            3056
+          ],
+          "note": "gradient transparent to gold"
+        },
+        {
+          "x": [
+            830,
+            1030
+          ],
+          "y": [
+            3055,
+            3056
+          ]
+        }
+      ]
+    },
+    "features": [
+      {
+        "i": 1,
+        "icon": {
+          "bbox": [
+            157,
+            3115,
+            215,
+            3170
+          ],
+          "w": 58,
+          "h": 55
+        },
+        "title": {
+          "text": "品牌赋能",
+          "bbox": [
+            235,
+            3106,
+            327,
+            3126
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "统一VI · 品牌背书 ·",
+            "bbox": [
+              235,
+              3142,
+              379,
+              3158
+            ]
+          },
+          {
+            "text": "案例素材",
+            "bbox": [
+              235,
+              3166,
+              296,
+              3182
+            ]
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "icon": {
+          "bbox": [
+            460,
+            3114,
+            514,
+            3169
+          ],
+          "w": 54,
+          "h": 55
+        },
+        "title": {
+          "text": "技术赋能",
+          "bbox": [
+            530,
+            3106,
+            627,
+            3126
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "AI选品工具 ·"
+          },
+          {
+            "text": "数据榜单开放使用"
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "icon": {
+          "bbox": [
+            746,
+            3115,
+            795,
+            3167
+          ],
+          "w": 49,
+          "h": 52
+        },
+        "title": {
+          "text": "供应链赋能",
+          "bbox": [
+            810,
+            3106,
+            930,
+            3126
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "产地直采 · 品质溯源 ·"
+          },
+          {
+            "text": "稳定供货"
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "icon": {
+          "bbox": [
+            1040,
+            3117,
+            1093,
+            3167
+          ],
+          "w": 53,
+          "h": 50
+        },
+        "title": {
+          "text": "营销赋能",
+          "bbox": [
+            1110,
+            3106,
+            1204,
+            3126
+          ]
+        },
+        "desc_lines": [
+          {
+            "text": "主图详情视频与"
+          },
+          {
+            "text": "话术物料支持"
+          }
+        ]
+      }
+    ],
+    "features_dividers": {
+      "x": [
+        420,
+        703,
+        998
+      ],
+      "y": [
+        3100,
+        3190
+      ],
+      "width": 1
+    },
+    "features_title_style": {
+      "font_size": 22,
+      "weight": 700,
+      "color": "#E9E7E9",
+      "y": [
+        3106,
+        3126
+      ]
+    },
+    "features_desc_style": {
+      "font_size": 16,
+      "color": "#B4B0B2",
+      "line_pitch": 24,
+      "y": [
+        3142,
+        3158
+      ],
+      "second_line_y": [
+        3166,
+        3182
+      ]
+    },
+    "cta": {
+      "pill": {
+        "bbox": [
+          525,
+          3234,
+          881,
+          3304
+        ],
+        "w": 356,
+        "h": 70,
+        "radius": 35,
+        "gradient": [
+          "#F2D8B4",
+          "#C0986B",
+          "#AB8255"
+        ],
+        "border_highlight": "#F7E6C9",
+        "shadow": "0 10px 30px rgba(0,0,0,.45)"
+      },
+      "label": {
+        "text": "申请成为合作伙伴",
+        "bbox": [
+          570,
+          3256,
+          778,
+          3281
+        ],
+        "font_size": 27,
+        "weight": 700,
+        "color": "#242543"
+      },
+      "arrow_circle": {
+        "bbox": [
+          802,
+          3251,
+          840,
+          3290
+        ],
+        "diameter": 39,
+        "fill": "#172A46",
+        "icon": "white arrow 18px"
+      },
+      "secondary_link": {
+        "text": "合作咨询 · 渠道招商",
+        "bbox": [
+          924,
+          3257,
+          1118,
+          3277
+        ],
+        "font_size": 20,
+        "weight": 500,
+        "color": "#DAC19F"
+      }
+    }
+  },
+  "footer": {
+    "y_top": 3373,
+    "y_bottom": 3827,
+    "height": 455,
+    "bg": [
+      "#12223C",
+      "#0D1A32"
+    ],
+    "values": {
+      "row_y": [
+        3417,
+        3467
+      ],
+      "items": [
+        {
+          "i": 1,
+          "icon": {
+            "bbox": [
+              126,
+              3417,
+              176,
+              3467
+            ],
+            "diameter": 50
+          },
+          "title": {
+            "text": "全球产地直采",
+            "bbox": [
+              198,
+              3419,
+              328,
+              3438
+            ]
+          },
+          "sub": {
+            "text": "源头直采 · 品质保障",
+            "bbox": [
+              198,
+              3452,
+              342,
+              3465
+            ]
+          }
+        },
+        {
+          "i": 2,
+          "icon": {
+            "bbox": [
+              441,
+              3417,
+              487,
+              3467
+            ],
+            "diameter": 46
+          },
+          "title": {
+            "text": "四大品类矩阵",
+            "bbox": [
+              511,
+              3419,
+              655,
+              3438
+            ]
+          },
+          "sub": {
+            "text": "全球甄选 · 多元品类",
+            "bbox": [
+              511,
+              3452,
+              655,
+              3465
+            ]
+          }
+        },
+        {
+          "i": 3,
+          "icon": {
+            "bbox": [
+              753,
+              3417,
+              795,
+              3467
+            ],
+            "diameter": 42
+          },
+          "title": {
+            "text": "全链品质溯源",
+            "bbox": [
+              819,
+              3419,
+              963,
+              3438
+            ]
+          },
+          "sub": {
+            "text": "全程追溯 · 透明可信",
+            "bbox": [
+              819,
+              3452,
+              963,
+              3465
+            ]
+          }
+        },
+        {
+          "i": 4,
+          "icon": {
+            "bbox": [
+              1059,
+              3417,
+              1110,
+              3467
+            ],
+            "diameter": 51
+          },
+          "title": {
+            "text": "AI 智能选品",
+            "bbox": [
+              1131,
+              3419,
+              1275,
+              3438
+            ]
+          },
+          "sub": {
+            "text": "智能匹配 · 精准推荐",
+            "bbox": [
+              1131,
+              3452,
+              1275,
+              3465
+            ]
+          }
+        }
+      ],
+      "dividers_x": [
+        390,
+        706,
+        1010
+      ],
+      "title_style": {
+        "font_size": 22,
+        "weight": 600,
+        "color": "#E5E4E7"
+      },
+      "sub_style": {
+        "font_size": 14,
+        "color": "#8A8D9A"
+      },
+      "icon_to_text_gap": 22
+    },
+    "horizontal_divider": {
+      "y": 3513,
+      "height": 1,
+      "color": "#21334C",
+      "x": [
+        88,
+        1330
+      ]
+    },
+    "brand": {
+      "mark": {
+        "bbox": [
+          88,
+          3569,
+          160,
+          3639
+        ],
+        "w": 73,
+        "h": 71,
+        "color": [
+          "#C8A57A",
+          "#A98B5F"
+        ]
+      },
+      "wordmark": {
+        "text": "通丝路",
+        "bbox": [
+          176,
+          3574,
+          315,
+          3614
+        ],
+        "w": 139,
+        "h": 40,
+        "font_size": 44,
+        "weight": 800,
+        "color": "#F9F9FA"
+      },
+      "caps": {
+        "text": "TONG SILU GROUP",
+        "bbox": [
+          176,
+          3624,
+          315,
+          3634
+        ],
+        "h": 11,
+        "font_size": 14,
+        "letter_spacing": 1.75,
+        "letter_spacing_range": [
+          1.5,
+          2
+        ],
+        "color": "#B4B0B7"
+      },
+      "slogan": {
+        "text": "以诚通途 · 利他致远",
+        "bbox": [
+          94,
+          3682,
+          327,
+          3703
+        ],
+        "w": 233,
+        "font_size": 22,
+        "weight": 500,
+        "color": "#C7AC8F"
+      },
+      "company": {
+        "text": "上海通丝路国际贸易有限公司",
+        "bbox": [
+          91,
+          3727,
+          333,
+          3743
+        ],
+        "w": 242,
+        "font_size": 19,
+        "color": "#8E8E96"
+      }
+    },
+    "links": {
+      "columns": [
+        {
+          "x0": 811,
+          "x1": 888,
+          "items": [
+            "关于我们",
+            "品类中心",
+            "AI 智选助手"
+          ]
+        },
+        {
+          "x0": 1041,
+          "x1": 1117,
+          "items": [
+            "选购指南",
+            "渠道合作",
+            "联系方式"
+          ]
+        }
+      ],
+      "rows_y": [
+        [
+          3573,
+          3591
+        ],
+        [
+          3621,
+          3639
+        ],
+        [
+          3670,
+          3691
+        ]
+      ],
+      "row_pitch": 48,
+      "font_size": 20,
+      "color": "#B4B4C1",
+      "column_gap": 153
+    },
+    "bottom_trails": [
+      {
+        "y": [
+          3740,
+          3761
+        ]
+      },
+      {
+        "y": [
+          3780,
+          3791
+        ]
+      }
+    ],
+    "copyright_row": false
+  },
+  "copy": {
+    "nav": [
+      "首页",
+      "道地中药材",
+      "宠物生活",
+      "精品红酒",
+      "臻品酒具",
+      "AI 智选",
+      "关于我们"
+    ],
+    "logo": [
+      "通丝路",
+      "TONG SILU GROUP"
+    ],
+    "hero": [
+      "TECH-POWERED GLOBAL SOURCING",
+      "用算法甄选全球好物",
+      "通丝路集团 · 以数据与技术连接道地药材、宠物生活、",
+      "精品红酒与臻品酒具",
+      "体验 AI 智选助手",
+      "浏览品类"
+    ],
+    "ai_card": [
+      "AI 智选助手",
+      "7×24小时在线，为你推荐更合适的选择",
+      "送长辈、预算300、不辣口的红酒，",
+      "为你智能推荐...",
+      "正在为你分析需求...",
+      "正在语言人析需求...",
+      "正在为你你分需求...",
+      "告诉我你的需求..."
+    ],
+    "ai_card_recommended": [
+      "正在为你分析需求...",
+      "正在为你分析需求...",
+      "正在为你分析需求..."
+    ],
+    "panel": [
+      "AI 智选助手 · 7×24 为你选对好物",
+      "智能导购",
+      "自然语言说需求，一键匹配",
+      "个性匹配",
+      "按场景人群偏好推荐",
+      "品鉴科普",
+      "产地工艺年份口感解读",
+      "养护咨询",
+      "喂养与保存方法答疑"
+    ],
+    "categories": [
+      "四大品类 品质矩阵",
+      "从道地药材到餐桌酒具，全链路甄选全球好物",
+      "01",
+      "道地中药材",
+      "溯源产地 · 匠心甄选",
+      "02",
+      "宠物生活",
+      "科学喂养 · 陪伴成长",
+      "03",
+      "精品红酒",
+      "丝路酒庄 · 年份陈酿",
+      "04",
+      "臻品酒具",
+      "匠心工艺 · 品鉴搭配"
+    ],
+    "tools": [
+      "技术驱动的选品与体验",
+      "自研算法与工具，让每一次选择有依据",
+      "红酒配餐配杯推荐器",
+      "输入菜系口味预算，智能匹配酒款与杯型",
+      "好物匹配引擎",
+      "多维度标签匹配，个性推荐组合",
+      "溯源品鉴知识库",
+      "产地工艺年份储存结构化解读"
+    ],
+    "guides": [
+      "选购指南与榜单",
+      "专业榜单与实用指南，让选择更简单",
+      "红酒性价比榜",
+      "年份产区与口碑横评",
+      "道地药材溯源指南",
+      "产地等级与工艺解读",
+      "宠物喂养建议",
+      "按年龄体重科学喂养",
+      "酒具搭配知识",
+      "杯型选择与保养方法"
+    ],
+    "cooperation": [
+      "渠道合作 · 品牌与技术共建",
+      "诚邀经销商、代理商、礼品团购与跨境渠道，共售通丝路产品与品牌",
+      "经销商 / 代理商",
+      "区域渠道分销，共享产品矩阵与",
+      "供货体系",
+      "礼品团购 / 企业采购",
+      "节日礼品、商务定制、礼盒套装",
+      "跨境与线上渠道",
+      "直播间、社群、电商平台分销合作",
+      "合作伙伴四大赋能",
+      "品牌赋能",
+      "统一VI · 品牌背书 ·",
+      "案例素材",
+      "技术赋能",
+      "AI选品工具 ·",
+      "数据榜单开放使用",
+      "供应链赋能",
+      "产地直采 · 品质溯源 ·",
+      "稳定供货",
+      "营销赋能",
+      "主图详情视频与",
+      "话术物料支持",
+      "申请成为合作伙伴",
+      "合作咨询 · 渠道招商"
+    ],
+    "footer": [
+      "全球产地直采",
+      "源头直采 · 品质保障",
+      "四大品类矩阵",
+      "全球甄选 · 多元品类",
+      "全链品质溯源",
+      "全程追溯 · 透明可信",
+      "AI 智能选品",
+      "智能匹配 · 精准推荐",
+      "通丝路",
+      "TONG SILU GROUP",
+      "以诚通途 · 利他致远",
+      "上海通丝路国际贸易有限公司",
+      "关于我们",
+      "品类中心",
+      "AI 智选助手",
+      "选购指南",
+      "渠道合作",
+      "联系方式"
+    ]
+  },
+  "spacing_summary_y": [
+    {
+      "from": "nav_height",
+      "to": 83
+    },
+    {
+      "from": "hero_top_83",
+      "to": "eyebrow_top_210",
+      "gap": 127
+    },
+    {
+      "from": "eyebrow_bottom_221",
+      "to": "gold_rule_235",
+      "gap": 14
+    },
+    {
+      "from": "gold_rule_236",
+      "to": "h1_top_255",
+      "gap": 19
+    },
+    {
+      "from": "h1_bottom_318",
+      "to": "subtitle_top_349",
+      "gap": 31
+    },
+    {
+      "from": "subtitle_line_pitch",
+      "gap": 33
+    },
+    {
+      "from": "subtitle_bottom_402",
+      "to": "cta_top_455",
+      "gap": 53
+    },
+    {
+      "from": "hero_bottom_703",
+      "to": "panel_top_678",
+      "gap": -25,
+      "note": "panel overlaps hero"
+    },
+    {
+      "from": "panel_top_678",
+      "to": "panel_heading_735",
+      "gap": 57
+    },
+    {
+      "from": "panel_heading_bottom_761",
+      "to": "circle_top_797",
+      "gap": 36
+    },
+    {
+      "from": "circle_bottom_878",
+      "to": "col_title_898",
+      "gap": 20
+    },
+    {
+      "from": "col_title_bottom_919",
+      "to": "desc_935",
+      "gap": 16
+    },
+    {
+      "from": "desc_bottom_951",
+      "to": "panel_bottom_1018",
+      "gap": 67
+    },
+    {
+      "from": "panel_bottom_1018",
+      "to": "cats_heading_1088",
+      "gap": 70
+    },
+    {
+      "from": "cats_heading_bottom_1140",
+      "to": "subtitle_1163",
+      "gap": 23
+    },
+    {
+      "from": "cats_subtitle_1181",
+      "to": "cards_1222",
+      "gap": 41
+    },
+    {
+      "from": "cats_cards_bottom_1629",
+      "to": "section_end_1667",
+      "gap": 38
+    },
+    {
+      "from": "tools_section_1668",
+      "to": "heading_1712",
+      "gap": 44
+    },
+    {
+      "from": "tools_heading_1753",
+      "to": "subtitle_1780",
+      "gap": 27
+    },
+    {
+      "from": "tools_subtitle_1800",
+      "to": "cards_1831",
+      "gap": 31
+    },
+    {
+      "from": "tools_cards_bottom_2102",
+      "to": "section_end_2138",
+      "gap": 36
+    },
+    {
+      "from": "guides_section_2139",
+      "to": "heading_2179",
+      "gap": 40
+    },
+    {
+      "from": "guides_heading_2221",
+      "to": "subtitle_2245",
+      "gap": 24
+    },
+    {
+      "from": "guides_subtitle_2263",
+      "to": "cards_2297",
+      "gap": 34
+    },
+    {
+      "from": "guides_cards_bottom_2574",
+      "to": "section_end_2610",
+      "gap": 36
+    },
+    {
+      "from": "coop_top_2611",
+      "to": "heading_2667",
+      "gap": 56
+    },
+    {
+      "from": "coop_heading_2708",
+      "to": "subtitle_2736",
+      "gap": 28
+    },
+    {
+      "from": "coop_subtitle_2756",
+      "to": "cards_2800",
+      "gap": 44
+    },
+    {
+      "from": "coop_cards_bottom_3002",
+      "to": "features_heading_3045",
+      "gap": 43
+    },
+    {
+      "from": "features_heading_3066",
+      "to": "feature_titles_3106",
+      "gap": 40
+    },
+    {
+      "from": "features_desc_bottom_3182",
+      "to": "cta_3234",
+      "gap": 52
+    },
+    {
+      "from": "cta_bottom_3304",
+      "to": "coop_end_3372",
+      "gap": 68
+    },
+    {
+      "from": "footer_top_3373",
+      "to": "values_3417",
+      "gap": 44
+    },
+    {
+      "from": "values_bottom_3467",
+      "to": "divider_3513",
+      "gap": 46
+    },
+    {
+      "from": "divider_3513",
+      "to": "brand_mark_3569",
+      "gap": 56
+    },
+    {
+      "from": "brand_mark_bottom_3639",
+      "to": "slogan_3682",
+      "gap": 43
+    },
+    {
+      "from": "slogan_3703",
+      "to": "company_3727",
+      "gap": 24
+    }
+  ],
+  "uncertainties": [
+    {
+      "rank": 1,
+      "item": "font families",
+      "detail": "no font metadata in raster; sizes derived from ink bbox / 0.93 em ratio; expect +/-1-2px"
+    },
+    {
+      "rank": 2,
+      "item": "AI card glass",
+      "detail": "translucent card; effective fill #E9EBF3->#F2F3F8; backdrop blur impression 14-20px, not measurable"
+    },
+    {
+      "rank": 3,
+      "item": "decorative artwork",
+      "detail": "earth, city, trails, coop globe, stars are baked raster; use exported image assets"
+    },
+    {
+      "rank": 4,
+      "item": "heading ink inconsistency",
+      "detail": "cats/panel navy (#0B1D46/#0E1844) vs tools/guides near-black (#080707)"
+    },
+    {
+      "rank": 5,
+      "item": "content grids disagree",
+      "detail": "cats 1290, tools 1223, guides 1229, coop cards 1073 wide"
+    },
+    {
+      "rank": 6,
+      "item": "AI status strings garbled",
+      "detail": "rows 2-3 differ from row 1 in pixels; treat as repeated placeholder"
+    },
+    {
+      "rank": 7,
+      "item": "column centre drift",
+      "detail": "panel dividers 387/708/1020 and feature icon x 157/460/746/1040 drift up to 13px from even split"
+    },
+    {
+      "rank": 8,
+      "item": "radii squircle-smoothed",
+      "detail": "report circle-fit ranges; use upper value"
+    }
+  ]
+}

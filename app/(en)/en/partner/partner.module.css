@@ -1,0 +1,6 @@
+.page {
+  position: relative;
+  /* The EN nav is fixed; its height is exposed by en.css (88 / 64 / 30). */
+  padding-top: var(--en-nav-h, 88px);
+  background: #fafafa;
+}

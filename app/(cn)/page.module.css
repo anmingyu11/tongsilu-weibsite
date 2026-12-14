@@ -1,0 +1,282 @@
+.main {
+  position: relative;
+  padding-top: 83px;
+  background: #fbfbfc;
+}
+
+.aiPanelWrap {
+  position: relative;
+  z-index: 2;
+}
+
+.lightZone {
+  position: relative;
+  background:
+    radial-gradient(120% 60% at 50% 12%, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0) 62%),
+    linear-gradient(
+      180deg,
+      #f6f6f9 0%,
+      #f7f7f9 22%,
+      #f6f6f8 38%,
+      #f4f4f7 62%,
+      #f7f7f8 72%,
+      #fafafa 82%,
+      #fafafa 100%
+    );
+}
+
+.darkZone {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  --dark-h: 1215.96px;
+  border-radius: 24px 24px 0 0;
+  background:
+    radial-gradient(90% 55% at 78% 6%, rgba(40, 70, 110, 0.24) 0%, rgba(8, 20, 39, 0) 62%),
+    linear-gradient(
+      180deg,
+      #081427 0%,
+      #081429 30%,
+      #0a1830 56%,
+      #0d1e38 80%,
+      #0b1b34 100%
+    );
+  color: #f2efe9;
+}
+
+.darkStage {
+  position: relative;
+}
+
+/* pixel-accurate dark background extracted from the design (desktop >=1413px) */
+.coopBg {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: -4;
+  width: 1413px;
+  height: 1216px;
+  margin-left: -706.5px;
+  background-image: url("/images/deco/coop-bg.png");
+  background-image: image-set(
+    url("/images/deco/coop-bg.png") 1x,
+    url("/images/deco/coop-bg@2x.jpg") 2x
+  );
+  background-repeat: no-repeat;
+  background-size: 1413px 1216px;
+  background-position: center top;
+}
+
+/* deep-space earth on the right, heavily muted so text stays legible */
+.earth {
+  position: absolute;
+  top: -840px;
+  right: -420px;
+  z-index: -3;
+  width: 1900px;
+  height: 1500px;
+  background-image: url("/images/deco/earth-night.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
+  opacity: 0.72;
+  filter: brightness(0.52) saturate(0.9) contrast(1.03);
+  -webkit-mask-image: radial-gradient(
+    86% 86% at 84% 34%,
+    #000 0%,
+    #000 34%,
+    rgba(0, 0, 0, 0.6) 58%,
+    rgba(0, 0, 0, 0) 82%
+  );
+  mask-image: radial-gradient(
+    86% 86% at 84% 34%,
+    #000 0%,
+    #000 34%,
+    rgba(0, 0, 0, 0.6) 58%,
+    rgba(0, 0, 0, 0) 82%
+  );
+  animation: earth-drift 30s ease-in-out infinite alternate;
+}
+
+@keyframes earth-drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-14px, 8px, 0) scale(1.015);
+  }
+}
+
+/* gold light-trail sash that sweeps under the glass cards */
+.trailMid {
+  position: absolute;
+  left: -14%;
+  right: -6%;
+  top: 210px;
+  z-index: -2;
+  height: 820px;
+  background-image: url("/images/deco/aurora.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 28%;
+  opacity: 0.44;
+  mix-blend-mode: screen;
+  transform: scaleY(-1);
+  -webkit-mask-image:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.8) 22%,
+      #000 46%,
+      #000 62%,
+      rgba(0, 0, 0, 0) 92%
+    ),
+    linear-gradient(90deg, #000 0%, #000 34%, rgba(0, 0, 0, 0.45) 66%, rgba(0, 0, 0, 0) 94%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.8) 22%,
+      #000 46%,
+      #000 62%,
+      rgba(0, 0, 0, 0) 92%
+    ),
+    linear-gradient(90deg, #000 0%, #000 34%, rgba(0, 0, 0, 0.45) 66%, rgba(0, 0, 0, 0) 94%);
+  mask-composite: intersect;
+}
+
+/* footer-bottom trails */
+.trailBottom {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: 720px;
+  z-index: -2;
+  height: 780px;
+  background-image: url("/images/deco/aurora.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 46%;
+  opacity: 0.44;
+  mix-blend-mode: screen;
+  transform: scaleY(-1);
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    #000 34%,
+    #000 62%,
+    rgba(0, 0, 0, 0.35) 84%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    #000 34%,
+    #000 62%,
+    rgba(0, 0, 0, 0.35) 84%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* vignette so the left text column keeps contrast */
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(4, 10, 22, 0.86) 0%, rgba(4, 10, 22, 0.42) 32%, rgba(4, 10, 22, 0) 62%),
+    linear-gradient(0deg, rgba(4, 10, 22, 0.55) 0%, rgba(4, 10, 22, 0) 26%),
+    radial-gradient(70% 40% at 50% 100%, rgba(5, 12, 24, 0.35) 0%, rgba(5, 12, 24, 0) 70%);
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.4px 1.4px at 12% 18%, rgba(255, 255, 255, 0.5) 50%, rgba(255, 255, 255, 0) 100%),
+    radial-gradient(1.1px 1.1px at 32% 64%, rgba(255, 255, 255, 0.35) 50%, rgba(255, 255, 255, 0) 100%),
+    radial-gradient(1.5px 1.5px at 58% 28%, rgba(255, 240, 214, 0.4) 50%, rgba(255, 240, 214, 0) 100%),
+    radial-gradient(1px 1px at 76% 72%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 100%),
+    radial-gradient(1.2px 1.2px at 88% 42%, rgba(255, 255, 255, 0.4) 50%, rgba(255, 255, 255, 0) 100%),
+    radial-gradient(1px 1px at 44% 88%, rgba(255, 255, 255, 0.28) 50%, rgba(255, 255, 255, 0) 100%);
+  background-size:
+    320px 260px,
+    380px 320px,
+    420px 300px,
+    300px 380px,
+    460px 340px,
+    360px 280px;
+  opacity: 0.95;
+  animation: star-twinkle 7s ease-in-out infinite;
+}
+
+/* ---------- desktop: use the real design backdrop, hide CSS-composed layers ---------- */
+@media (min-width: 1413px) {
+  .darkZone {
+    background: linear-gradient(180deg, #081427 0%, #0b1b34 100%);
+  }
+  .coopBg {
+    display: none;
+  }
+
+  /* wide screens: the whole dark section scales like the hero, so the
+     design art always fills the viewport width with no seams or distortion;
+     the art itself is painted as the zone background (outside the transformed
+     stage) with a 4x asset so it stays sharp on large / retina screens */
+  .darkZone {
+    height: calc(var(--dark-h) * var(--hs));
+    background-image: url("/images/deco/coop-bg@4x.webp");
+    background-size: 100% 100%;
+    background-position: top center;
+    background-repeat: no-repeat;
+  }
+
+  .darkStage {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 1413px;
+    height: var(--dark-h);
+    margin-left: -706.5px;
+    transform: scale(var(--hs));
+    transform-origin: top center;
+  }
+  .earth,
+  .trailMid,
+  .trailBottom,
+  .shade,
+  .stars {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .main {
+    padding-top: 72px;
+  }
+}
+
+@media (max-width: 720px) {
+  .earth {
+    top: -340px;
+    right: -520px;
+    width: 1300px;
+    height: 1050px;
+    opacity: 0.4;
+  }
+  .trailMid {
+    top: 200px;
+    height: 560px;
+    opacity: 0.4;
+  }
+  .trailBottom {
+    top: 780px;
+    height: 620px;
+    opacity: 0.42;
+  }
+}

@@ -1,0 +1,350 @@
+.footer {
+  position: relative;
+  padding: 43px 0 81px;
+}
+
+.inner {
+  max-width: 1237px;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.value {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 52px;
+  padding-left: 44px;
+}
+
+.value:first-child {
+  padding-left: 38px;
+}
+
+.value::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(214, 224, 242, 0) 0%,
+    rgba(214, 224, 242, 0.12) 25%,
+    rgba(214, 224, 242, 0.12) 75%,
+    rgba(214, 224, 242, 0) 100%
+  );
+}
+
+.value:first-child::before {
+  display: none;
+}
+
+.valueIcon {
+  flex: 0 0 auto;
+  opacity: 0.96;
+}
+
+.valueIcon img {
+  display: block;
+}
+
+.valueTitle {
+  color: #f3f1ec;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+}
+
+.valueDesc {
+  margin-top: 1px;
+  color: #9aa6b9;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.divider {
+  height: 1px;
+  margin-top: 45px;
+  background: linear-gradient(
+    90deg,
+    rgba(196, 210, 232, 0.02) 0%,
+    rgba(196, 210, 232, 0.22) 12%,
+    rgba(196, 210, 232, 0.22) 88%,
+    rgba(196, 210, 232, 0.02) 100%
+  );
+}
+
+.brandRow {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  margin-top: 55px;
+}
+
+.brandCol {
+  flex: 0 0 auto;
+}
+
+.brandLockup {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  height: 80px;
+}
+
+.brandEmblem {
+  display: block;
+  width: 74px;
+  height: 73px;
+  flex: 0 0 auto;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.brandName {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.brandLatin {
+  color: #f3f1ec;
+  font-family: var(--font-latin);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+
+.slogan {
+  margin-top: 25px;
+  padding-left: 6px;
+  color: #e4bd88;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+}
+
+.company {
+  margin-top: 11px;
+  padding-left: 4px;
+  color: #e8e5de;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+}
+
+.links {
+  position: absolute;
+  left: 723px;
+  top: 3px;
+  display: grid;
+  grid-template-columns: 95px auto;
+  column-gap: 134px;
+}
+
+.linkCol {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  line-height: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: block;
+  color: #d9dee8;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  transition: color 0.3s var(--ease-out);
+}
+
+.link:hover {
+  color: #f0cf9b;
+}
+
+@media (max-width: 1280px) {
+  .inner {
+    max-width: none;
+    padding-inline: 44px;
+  }
+  .value {
+    padding-left: 24px;
+    gap: 14px;
+  }
+  .value:first-child {
+    padding-left: 0;
+  }
+  .valueTitle {
+    font-size: 17px;
+  }
+  .valueDesc {
+    font-size: 12px;
+  }
+  .links {
+    position: static;
+    margin-left: auto;
+    column-gap: 90px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 40px 0 60px;
+  }
+  .values {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 26px;
+  }
+  .value {
+    padding-left: 20px;
+  }
+  .value:nth-child(3) {
+    padding-left: 0;
+  }
+  .value:nth-child(3)::before {
+    display: none;
+  }
+  .value:nth-child(odd) {
+    padding-left: 0;
+  }
+  .value:nth-child(odd)::before {
+    display: none;
+  }
+  .brandRow {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .links {
+    position: static;
+    margin-left: 0;
+    column-gap: 120px;
+  }
+}
+
+@media (max-width: 720px) {
+  .footer {
+    padding: 34px 0 46px;
+  }
+  .inner {
+    padding-inline: 24px;
+  }
+  .values {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+  .value {
+    padding-left: 0;
+  }
+  .valueIcon img {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  .valueTitle {
+    font-size: 15px;
+  }
+  .valueDesc {
+    font-size: 11px;
+  }
+  .divider {
+    margin-top: 26px;
+  }
+  .brandRow {
+    margin-top: 32px;
+    gap: 30px;
+  }
+  .brandLockup {
+    width: 178px;
+  }
+  .slogan {
+    margin-top: 22px;
+    font-size: 17px;
+  }
+  .company {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .links {
+    column-gap: 70px;
+  }
+  .linkCol {
+    gap: 18px;
+  }
+  .link {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+/* Desktop (>=1413): icons / divider / logo come from the design backdrop image */
+@media (min-width: 1413px) {
+  .footer {
+    padding-bottom: 80px;
+  }
+
+  .valueIcon {
+    visibility: visible;
+  }
+
+  .value::before {
+    display: none;
+  }
+
+  .valueText {
+    margin-top: -3px;
+  }
+
+  .valueDesc {
+    margin-top: 6px;
+  }
+
+  .divider {
+    visibility: hidden;
+  }
+
+  .brandLockup {
+    visibility: visible;
+  }
+
+  .slogan {
+    margin-top: 22px;
+  }
+
+  .company {
+    margin-top: 15px;
+  }
+
+  .links {
+    top: 1px;
+  }
+}

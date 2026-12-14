@@ -1,0 +1,5 @@
+.main {
+  position: relative;
+  padding-top: var(--en-nav-h);
+  background: #f7f7f9;
+}

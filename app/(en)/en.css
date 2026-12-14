@@ -1,0 +1,208 @@
+/* ============================================================
+   English site (/en) — global tokens, fonts and shared primitives
+   Design references:
+     04-海外B站-桌面端设计稿-v2.png  (1413 × 3336)
+     05-海外B站-移动端设计稿-v2.png  (1080 × 3838 → 360 CSS)
+   Imported by app/(en)/layout.tsx. Shared by /en and /en/partner.
+   ============================================================ */
+
+/* ---------- EN fonts (see docs/en-design-spec.md) ---------- */
+/* Display / headings: Plus Jakarta Sans (700/600)
+   Body / UI copy:      Manrope (400–700)
+   Variable woff2 files delivered by en-assets to /public/fonts/en/. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/en/plus-jakarta-sans-var.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("/fonts/en/manrope-var.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Brand ink */
+  --en-ink: #0a1b3f;
+  --en-ink-soft: #16264a;
+  --en-ink-muted: #4c566b;
+  --en-body-text: #5c6473;
+  --en-navy: #071630;
+  --en-navy-2: #0b1e3e;
+
+  /* Champagne gold ramp (same family as the CN site) */
+  --en-gold: #c8a15f;
+  --en-gold-deep: #a87a3a;
+  --en-gold-text: #9a7437;
+  --en-gold-light: #e8cfa2;
+  --en-gold-line: rgba(200, 161, 95, 0.55);
+  --en-cream: #fbf6ee;
+
+  /* Surfaces */
+  --en-paper: #f6f6f8;
+  --en-paper-2: #fbfbfb;
+  --en-line: #e9e9ee;
+
+  /* Type */
+  --en-display: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system,
+    "Segoe UI", Arial, sans-serif;
+  --en-body: "Manrope", "Plus Jakarta Sans", system-ui, -apple-system,
+    "Segoe UI", Arial, sans-serif;
+
+  /* Layout */
+  --en-shell: 1413px;
+  --en-nav-h: 88px;
+  --en-pad: 96px;
+
+  /* Motion */
+  --en-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --en-ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+/* keep globals.css body background/reset, only switch the typeface for EN routes */
+body {
+  font-family: var(--en-body);
+  color: var(--en-ink);
+}
+
+html {
+  scroll-padding-top: calc(var(--en-nav-h) + 18px);
+}
+
+.en-sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- shared EN buttons ---------- */
+
+.en-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 999px;
+  font-family: var(--en-body);
+  font-weight: 600;
+  letter-spacing: 0.004em;
+  line-height: 1;
+  white-space: nowrap;
+  isolation: isolate;
+  transition:
+    transform 0.4s var(--en-ease),
+    box-shadow 0.4s var(--en-ease),
+    filter 0.4s var(--en-ease),
+    background-color 0.4s var(--en-ease),
+    border-color 0.4s var(--en-ease),
+    color 0.4s var(--en-ease);
+}
+
+.en-btn:hover {
+  transform: translateY(-2px);
+}
+
+.en-btn:active {
+  transform: translateY(0);
+}
+
+.en-btn svg {
+  flex: 0 0 auto;
+  transition: transform 0.4s var(--en-ease);
+}
+
+.en-btn:hover svg {
+  transform: translateX(3px);
+}
+
+/* champagne gold, white label — hero CTA / Match Products / Ready CTA */
+.en-btn--gold {
+  color: #fffdf8;
+  background:
+    linear-gradient(
+      180deg,
+      #f8dcad 0%,
+      #edc48d 24%,
+      #d7a566 62%,
+      #bd8950 100%
+    );
+  border: 1px solid rgba(255, 240, 214, 0.6);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.45) inset,
+    0 -1px 0 rgba(110, 70, 28, 0.24) inset,
+    0 14px 30px -14px rgba(150, 105, 48, 0.62),
+    0 2px 6px rgba(36, 27, 15, 0.12);
+  text-shadow: 0 1px 2px rgba(96, 64, 22, 0.22);
+}
+
+.en-btn--gold:hover {
+  filter: brightness(1.04);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.5) inset,
+    0 -1px 0 rgba(110, 70, 28, 0.24) inset,
+    0 20px 38px -16px rgba(150, 105, 48, 0.7),
+    0 3px 8px rgba(36, 27, 15, 0.14);
+}
+
+/* white pill with gold hairline — "Request a Sample" */
+.en-btn--light {
+  color: var(--en-ink);
+  background: #fff;
+  border: 1px solid rgba(190, 156, 104, 0.72);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 12px 26px -18px rgba(7, 22, 48, 0.35);
+}
+
+.en-btn--light:hover {
+  border-color: var(--en-gold);
+  color: #12234a;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 16px 30px -18px rgba(7, 22, 48, 0.4);
+}
+
+/* ---------- reveal (reuses globals.css .reveal + .is-in) ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .en-btn,
+  .en-btn svg {
+    transition-duration: 0.001ms;
+  }
+  .en-btn:hover {
+    transform: none;
+  }
+}
+
+/* ---------- responsive nav height (consumed by /en/partner too) ---------- */
+
+@media (max-width: 1000px) {
+  :root {
+    --en-nav-h: 64px;
+    --en-pad: 44px;
+  }
+  html {
+    scroll-padding-top: calc(var(--en-nav-h) + 14px);
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --en-nav-h: 46px;
+    --en-pad: 20px;
+  }
+  html {
+    scroll-padding-top: 58px;
+  }
+}
